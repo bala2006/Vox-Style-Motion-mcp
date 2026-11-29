@@ -1,0 +1,2 @@
+{ "dist": "../builds/plain-racer/dist", "query": "?dev&auto=1&seed=7", "out": "plain-racer-chase.mp4", "skip": 3.2, "seconds": 12, "width": 1280, "height": 720,
+  "stateJs": "JSON.stringify(window.__game && window.__game.state)", "stateEvery": 30 }

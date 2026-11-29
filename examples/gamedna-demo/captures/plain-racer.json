@@ -1,0 +1,3 @@
+{ "dist": "../builds/plain-racer/dist", "query": "?dev&auto=1&seed=7", "out": "plain-racer.mp4", "skip": 3.2, "seconds": 14, "width": 1280, "height": 720,
+  "events": [{ "t": 5, "do": "press", "key": "KeyC", "mark": "far" }, { "t": 8, "do": "press", "key": "KeyC", "mark": "hood" }, { "t": 11, "do": "press", "key": "KeyC", "mark": "cockpit" }],
+  "stateJs": "JSON.stringify(window.__game && window.__game.state)", "stateEvery": 30 }

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "text": "Ask an AI for a 3D game, and it will pass its own tests. Then you press play."
+ },
+ {
+  "id": "setup",
+  "text": "So we ran an experiment. Same brief, same Keero, same model, one run each. One project starts empty. The other has Game DNA installed."
+ },
+ {
+  "id": "race",
+  "text": "Game one is a racer. Both builds pass every test, and both drive themselves around the track. Without Game DNA, you get flat light and a boxy car. With Game DNA, the Kit's lit stage adds sky, sun shadows and fog, around a coupe built to real dimensions."
+ },
+ {
+  "id": "cockpit",
+  "text": "Now press C for the cockpit. Without Game DNA, a glowing hood fills a third of the screen. With Game DNA, the camera sits at the driver's eye, behind a dash, pillars and a mirror."
+ },
+ {
+  "id": "walk",
+  "text": "Game two is a walk through a valley, in third person. Without Game DNA, there is no person. With Game DNA, a walker one point seven five meters tall, built from measured body proportions, strolls past a parked car into the village."
+ },
+ {
+  "id": "bug",
+  "text": "So where did he go? On the first frame, the clock reports zero seconds. Speed becomes zero divided by zero. Not a number. The walk animation never recovers, so the walker is never drawn. And all thirty six tests still pass, because the tests use a fixed step."
+ },
+ {
+  "id": "kit",
+  "text": "Game DNA games run on the Kit's fixed-step loop, sixty ticks a second, and never a zero-length step. The hard parts are already written, and covered by two hundred and ten Kit tests."
+ },
+ {
+  "id": "numbers",
+  "text": "Across both games, the Game DNA builds imported fifteen Kit modules each. And they wrote fewer lines of their own. Thirty one percent fewer for the racer, thirty nine percent fewer for the walking game."
+ },
+ {
+  "id": "how",
+  "text": "How does it work? A Director skill fingerprints the project and writes Game Contracts. Then each decision opens one focused skill, out of twenty five, which points at tested code instead of prose."
+ },
+ {
+  "id": "kiro",
+  "text": "Game DNA was built with Keero itself. Specs drove every phase. Steering holds the rules. Hooks run the regression suite again after each task. And ten custom agents split the work, with a scope check on every write."
+ },
+ {
+  "id": "skeleton",
+  "text": "That is our Skeleton Crew entry. One skeleton, four games. Two Phaser games, and two three J S games, all built on the same Kit."
+ },
+ {
+  "id": "close",
+  "text": "Keero writes the code. Game DNA gives it the instincts of a game studio."
+ }
+]

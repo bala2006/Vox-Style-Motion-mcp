@@ -1,0 +1,3478 @@
+{
+ "title": "GameDNA: the same brief, with and without",
+ "cadence": "smooth",
+ "fade": {
+  "in": 12,
+  "out": 22
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "transition": "cut",
+   "minDuration": 236,
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "KIROWEEN 2026 · SKELETON CREW · GAMEDNA",
+     "at": 4,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "headline",
+     "text": "Ask an AI for a 3D game, / and it will ==pass its own tests.==",
+     "y": 104,
+     "size": 76,
+     "lineHeight": 1.16
+    },
+    {
+     "type": "terminal",
+     "at": "tests-4",
+     "x": 130,
+     "y": 470,
+     "w": 780,
+     "title": "TRAIL WALK · BUILT BY ORDINARY KIRO",
+     "rotate": -1.5,
+     "size": 30,
+     "lines": [
+      {
+       "cmd": "npx tsc --noEmit",
+       "verdict": "PASS",
+       "ok": true,
+       "at": "tests-4"
+      },
+      {
+       "cmd": "npx vitest --run",
+       "verdict": "36 PASSED",
+       "ok": true,
+       "at": "tests+10"
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "at": "Then",
+     "from": [
+      930,
+      640
+     ],
+     "to": [
+      1060,
+      610
+     ],
+     "bend": -0.35
+    },
+    {
+     "type": "polaroid",
+     "at": "press-2",
+     "src": "media/plain-walk-empty.png",
+     "x": 1080,
+     "y": 380,
+     "w": 680,
+     "rotate": 3,
+     "caption": "\"3rd person\" view, seed 7"
+    },
+    {
+     "type": "stamp",
+     "at": "play+8",
+     "text": "WHERE IS THE PLAYER?",
+     "x": 1130,
+     "y": 900,
+     "size": 52,
+     "rotate": -5
+    }
+   ],
+   "narration": "Ask an AI for a 3D game, and it will pass its own tests. Then you press play."
+  },
+  {
+   "id": "setup",
+   "transition": "pushRight",
+   "source": "Briefs, builds and measurements: gamedna-demo/builds · 2026-11-29",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "THE EXPERIMENT · ONE RUN EACH · NO RETRIES",
+     "at": 10,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "headline",
+     "text": "Same brief, same Kiro, / ==one run each.==",
+     "y": 96,
+     "size": 82,
+     "lineHeight": 1.15,
+     "wordAt": [
+      "Same",
+      "brief",
+      "same#2",
+      "Keero",
+      "one",
+      "run",
+      "each"
+     ]
+    },
+    {
+     "type": "paperCard",
+     "at": "project-4",
+     "x": 150,
+     "y": 420,
+     "w": 650,
+     "h": 360,
+     "rotate": -2.2,
+     "fill": "white",
+     "seed": 3,
+     "kicker": "SPECIMEN A · EMPTY PROJECT",
+     "title": "WITHOUT GAMEDNA",
+     "titleSize": 64,
+     "items": [
+      {
+       "text": "three 0.170 · vite 7.3 · vitest 4.1",
+       "at": "project"
+      },
+      {
+       "text": "Kiro, the session model",
+       "at": "starts"
+      },
+      {
+       "text": "Skills and Kit modules",
+       "value": "0",
+       "valueColor": "red",
+       "at": "empty"
+      }
+     ]
+    },
+    {
+     "type": "cutout",
+     "at": "DNA-6",
+     "src": "media/helix.svg",
+     "x": 850,
+     "y": 360,
+     "w": 220,
+     "h": 586,
+     "rotate": -8
+    },
+    {
+     "type": "paperCard",
+     "at": "other",
+     "x": 1120,
+     "y": 420,
+     "w": 650,
+     "h": 360,
+     "rotate": 2,
+     "seed": 7,
+     "kicker": "SPECIMEN B · INSTALL.MJS --KIT",
+     "title": "WITH GAMEDNA",
+     "titleSize": 64,
+     "items": [
+      {
+       "text": "Same stack, same model",
+       "at": "other"
+      },
+      {
+       "text": "Director + 25 skills",
+       "at": "DNA"
+      },
+      {
+       "text": "Kit modules in src/kit",
+       "value": "24",
+       "valueColor": "red",
+       "at": "installed"
+      }
+     ]
+    },
+    {
+     "type": "tape",
+     "at": "project-4",
+     "x": 420,
+     "y": 402,
+     "w": 140,
+     "rotate": -5
+    },
+    {
+     "type": "tape",
+     "at": "other",
+     "x": 1380,
+     "y": 402,
+     "w": 140,
+     "rotate": 4
+    }
+   ],
+   "narration": "So we ran an experiment. Same brief, same Keero, same model, one run each. One project starts empty. The other has Game DNA installed."
+  },
+  {
+   "id": "race",
+   "transition": "pushBottom",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "GAME 1 · RIDGELINE RACER · SEED 7 · AUTOMATIC DRIVER",
+     "at": 10,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "tag",
+     "at": 8,
+     "x": 92,
+     "y": 158,
+     "text": "WITHOUT GAMEDNA",
+     "color": "red",
+     "size": 40,
+     "rotate": -2
+    },
+    {
+     "type": "tag",
+     "at": 12,
+     "x": 1012,
+     "y": 158,
+     "text": "WITH GAMEDNA",
+     "color": "yellow",
+     "size": 40,
+     "rotate": 2
+    },
+    {
+     "type": "screen",
+     "at": 4,
+     "x": 70,
+     "y": 250,
+     "w": 860,
+     "rotate": -0.7,
+     "enterFrom": "left",
+     "url": "plain-racer · ordinary Kiro",
+     "badge": {
+      "text": "LIVE",
+      "speed": "REAL BUILD"
+     },
+     "media": [
+      {
+       "src": "media/plain-racer-chase.mp4",
+       "timeMap": [
+        {
+         "at": "start",
+         "t": 0.3
+        },
+        {
+         "at": "end",
+         "t": 11.9
+        }
+       ],
+       "maxSec": 11.95
+      }
+     ],
+     "camera": [
+      {
+       "at": "start",
+       "x": 960,
+       "y": 540,
+       "zoom": 1
+      },
+      {
+       "at": "flat-8",
+       "x": 960,
+       "y": 540,
+       "zoom": 1
+      },
+      {
+       "at": "boxy+6",
+       "x": 960,
+       "y": 640,
+       "zoom": 1.55
+      },
+      {
+       "at": "stage-6",
+       "x": 960,
+       "y": 640,
+       "zoom": 1.55
+      },
+      {
+       "at": "stage+10",
+       "x": 960,
+       "y": 540,
+       "zoom": 1
+      }
+     ],
+     "overlays": [
+      {
+       "type": "markerBox",
+       "at": "boxy",
+       "box": [
+        800,
+        540,
+        330,
+        230
+       ],
+       "color": "red",
+       "width": 6,
+       "exitAt": "stage"
+      }
+     ]
+    },
+    {
+     "type": "screen",
+     "at": 8,
+     "x": 990,
+     "y": 250,
+     "w": 860,
+     "rotate": 0.6,
+     "enterFrom": "right",
+     "url": "dna-racer · Kiro + GameDNA",
+     "badge": {
+      "text": "LIVE",
+      "speed": "REAL BUILD"
+     },
+     "media": [
+      {
+       "src": "media/dna-racer-chase.mp4",
+       "timeMap": [
+        {
+         "at": "start",
+         "t": 0.3
+        },
+        {
+         "at": "end",
+         "t": 11.9
+        }
+       ],
+       "maxSec": 11.95
+      }
+     ],
+     "camera": [
+      {
+       "at": "start",
+       "x": 960,
+       "y": 540,
+       "zoom": 1
+      },
+      {
+       "at": "coupe-10",
+       "x": 960,
+       "y": 540,
+       "zoom": 1
+      },
+      {
+       "at": "coupe+8",
+       "x": 960,
+       "y": 600,
+       "zoom": 1.5
+      }
+     ],
+     "overlays": [
+      {
+       "type": "markerBox",
+       "at": "coupe",
+       "box": [
+        790,
+        500,
+        340,
+        250
+       ],
+       "exitAt": "end"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "at": "test",
+     "text": "21 TESTS PASS",
+     "x": 250,
+     "y": 800,
+     "size": 46,
+     "rotate": -4,
+     "color": "ink"
+    },
+    {
+     "type": "stamp",
+     "at": "test+6",
+     "text": "28 TESTS PASS",
+     "x": 1180,
+     "y": 800,
+     "size": 46,
+     "rotate": 3,
+     "color": "ink"
+    },
+    {
+     "type": "tag",
+     "at": "flat",
+     "x": 170,
+     "y": 920,
+     "text": "FLAT LIGHT · BOXY CAR",
+     "color": "white",
+     "size": 40,
+     "rotate": -2
+    },
+    {
+     "type": "tag",
+     "at": "sky",
+     "x": 1080,
+     "y": 905,
+     "text": "SKY · SUN SHADOWS · FOG",
+     "color": "yellow",
+     "size": 40,
+     "rotate": 2
+    },
+    {
+     "type": "tag",
+     "at": "dimensions-4",
+     "x": 1240,
+     "y": 985,
+     "text": "COUPE 4.5 × 1.9 × 1.28 M",
+     "color": "white",
+     "size": 30,
+     "rotate": -1,
+     "font": "typewriter"
+    }
+   ],
+   "narration": "Game one is a racer. Both builds pass every test, and both drive themselves around the track. Without Game DNA, you get flat light and a boxy car. With Game DNA, the Kit's lit stage adds sky, sun shadows and fog, around a coupe built to real dimensions."
+  },
+  {
+   "id": "cockpit",
+   "transition": "pushRight",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "PRESS C · CHASE, CHASE FAR, HOOD, COCKPIT",
+     "at": 10,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "tag",
+     "at": 8,
+     "x": 92,
+     "y": 158,
+     "text": "WITHOUT GAMEDNA",
+     "color": "red",
+     "size": 40,
+     "rotate": -2
+    },
+    {
+     "type": "tag",
+     "at": 12,
+     "x": 1012,
+     "y": 158,
+     "text": "WITH GAMEDNA",
+     "color": "yellow",
+     "size": 40,
+     "rotate": 2
+    },
+    {
+     "type": "screen",
+     "at": 4,
+     "x": 70,
+     "y": 250,
+     "w": 860,
+     "rotate": -0.7,
+     "enterFrom": "left",
+     "url": "plain-racer · cockpit view",
+     "badge": {
+      "text": "LIVE",
+      "speed": "REAL BUILD"
+     },
+     "media": [
+      {
+       "src": "media/plain-racer.mp4",
+       "timeMap": [
+        {
+         "at": "start",
+         "t": 10.3
+        },
+        {
+         "at": "cockpit",
+         "t": 11.1
+        },
+        {
+         "at": "eye",
+         "t": 12.9
+        },
+        {
+         "at": "end",
+         "t": 13.9
+        }
+       ],
+       "maxSec": 13.95
+      }
+     ],
+     "overlays": [
+      {
+       "type": "highlight",
+       "at": "glowing",
+       "box": [
+        0,
+        668,
+        1920,
+        412
+       ],
+       "color": "red",
+       "exitAt": "camera"
+      },
+      {
+       "type": "markerBox",
+       "at": "glowing+2",
+       "box": [
+        12,
+        668,
+        1896,
+        400
+       ],
+       "color": "red",
+       "width": 7
+      }
+     ]
+    },
+    {
+     "type": "screen",
+     "at": 8,
+     "x": 990,
+     "y": 250,
+     "w": 860,
+     "rotate": 0.6,
+     "enterFrom": "right",
+     "url": "dna-racer · cockpit view",
+     "badge": {
+      "text": "LIVE",
+      "speed": "REAL BUILD"
+     },
+     "media": [
+      {
+       "src": "media/dna-racer.mp4",
+       "timeMap": [
+        {
+         "at": "start",
+         "t": 10.3
+        },
+        {
+         "at": "cockpit",
+         "t": 11.1
+        },
+        {
+         "at": "eye",
+         "t": 12.9
+        },
+        {
+         "at": "end",
+         "t": 13.9
+        }
+       ],
+       "maxSec": 13.95
+      }
+     ],
+     "camera": [
+      {
+       "at": "start",
+       "x": 960,
+       "y": 540,
+       "zoom": 1
+      },
+      {
+       "at": "eye-8",
+       "x": 960,
+       "y": 540,
+       "zoom": 1
+      },
+      {
+       "at": "eye+10",
+       "x": 900,
+       "y": 560,
+       "zoom": 1.3
+      }
+     ],
+     "overlays": [
+      {
+       "type": "markerBox",
+       "at": "dash",
+       "box": [
+        430,
+        680,
+        1480,
+        250
+       ],
+       "exitAt": "pillars"
+      },
+      {
+       "type": "markerBox",
+       "at": "pillars",
+       "box": [
+        370,
+        370,
+        270,
+        330
+       ],
+       "exitAt": "mirror"
+      },
+      {
+       "type": "circle",
+       "at": "mirror",
+       "box": [
+        355,
+        630,
+        175,
+        100
+       ],
+       "color": "red",
+       "pad": 16
+      }
+     ]
+    },
+    {
+     "type": "tag",
+     "at": "third",
+     "x": 180,
+     "y": 830,
+     "text": "39% OF THE VIEW IS HOOD",
+     "color": "white",
+     "size": 42,
+     "rotate": -3
+    },
+    {
+     "type": "tag",
+     "at": "driver",
+     "x": 1080,
+     "y": 830,
+     "text": "CAMERA ON THE CAR'S EYE MOUNT",
+     "color": "yellow",
+     "size": 38,
+     "rotate": 2
+    },
+    {
+     "type": "label",
+     "at": "mirror",
+     "x": 1090,
+     "y": 930,
+     "text": "buildCar() · @gamedna/kit/vehicle",
+     "size": 26,
+     "font": "typewriter"
+    }
+   ],
+   "narration": "Now press C for the cockpit. Without Game DNA, a glowing hood fills a third of the screen. With Game DNA, the camera sits at the driver's eye, behind a dash, pillars and a mirror."
+  },
+  {
+   "id": "walk",
+   "transition": "pushBottom",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "GAME 2 · TRAIL WALK · THIRD PERSON · SEED 7",
+     "at": 10,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "tag",
+     "at": 8,
+     "x": 92,
+     "y": 158,
+     "text": "WITHOUT GAMEDNA",
+     "color": "red",
+     "size": 40,
+     "rotate": -2
+    },
+    {
+     "type": "tag",
+     "at": 12,
+     "x": 1012,
+     "y": 158,
+     "text": "WITH GAMEDNA",
+     "color": "yellow",
+     "size": 40,
+     "rotate": 2
+    },
+    {
+     "type": "screen",
+     "at": 4,
+     "x": 70,
+     "y": 250,
+     "w": 860,
+     "rotate": -0.7,
+     "enterFrom": "left",
+     "url": "plain-walk · \"3rd person\"",
+     "badge": {
+      "text": "LIVE",
+      "speed": "REAL BUILD"
+     },
+     "media": [
+      {
+       "src": "media/plain-walk-third.mp4",
+       "timeMap": [
+        {
+         "at": "start",
+         "t": 0.4
+        },
+        {
+         "at": "end",
+         "t": 14.6
+        }
+       ],
+       "maxSec": 14.7
+      }
+     ],
+     "overlays": [
+      {
+       "type": "circle",
+       "at": "person#2",
+       "box": [
+        790,
+        500,
+        340,
+        470
+       ],
+       "color": "red",
+       "pad": 20,
+       "width": 8
+      }
+     ]
+    },
+    {
+     "type": "screen",
+     "at": 8,
+     "x": 990,
+     "y": 250,
+     "w": 860,
+     "rotate": 0.6,
+     "enterFrom": "right",
+     "url": "dna-walk · third person",
+     "badge": {
+      "text": "LIVE",
+      "speed": "REAL BUILD"
+     },
+     "media": [
+      {
+       "src": "media/dna-walk-third.mp4",
+       "timeMap": [
+        {
+         "at": "start",
+         "t": 0.4
+        },
+        {
+         "at": "walker-4",
+         "t": 0.6
+        },
+        {
+         "at": "parked",
+         "t": 4.3
+        },
+        {
+         "at": "end",
+         "t": 6.6
+        }
+       ],
+       "maxSec": 14.7
+      }
+     ],
+     "overlays": [
+      {
+       "type": "markerBox",
+       "at": "walker",
+       "box": [
+        780,
+        470,
+        260,
+        520
+       ],
+       "exitAt": "strolls"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "at": "person#2+4",
+     "text": "THE INVISIBLE MAN",
+     "x": 200,
+     "y": 830,
+     "size": 58,
+     "rotate": -6
+    },
+    {
+     "type": "tag",
+     "at": "meters",
+     "x": 1040,
+     "y": 820,
+     "text": "1.75 M · MEASURED BODY RATIOS",
+     "color": "white",
+     "size": 32,
+     "rotate": -2,
+     "font": "typewriter"
+    },
+    {
+     "type": "stamp",
+     "at": "village-6",
+     "text": "IT'S ALIVE!",
+     "x": 1330,
+     "y": 900,
+     "size": 74,
+     "rotate": 5,
+     "color": "red"
+    }
+   ],
+   "narration": "Game two is a walk through a valley, in third person. Without Game DNA, there is no person. With Game DNA, a walker one point seven five meters tall, built from measured body proportions, strolls past a parked car into the village."
+  },
+  {
+   "id": "bug",
+   "transition": "pushRight",
+   "source": "builds/plain-walk/src/sim/player.ts, lines 127 to 133; walker transforms read from the live three.js scene",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "WHY THE WALKER VANISHED",
+     "at": 10,
+     "y": 44,
+     "size": 24,
+     "x": 120
+    },
+    {
+     "type": "headline",
+     "text": "So where / ==did he go?==",
+     "align": "left",
+     "x": 120,
+     "y": 96,
+     "size": 92,
+     "width": 760
+    },
+    {
+     "type": "paperCard",
+     "at": "frame",
+     "x": 120,
+     "y": 390,
+     "w": 860,
+     "h": 250,
+     "rotate": -1.2,
+     "fill": "white",
+     "seed": 11,
+     "kicker": "PLAIN-WALK · SRC/SIM/PLAYER.TS",
+     "items": [
+      {
+       "prefix": "127",
+       "text": "const ax = (p.x - x0) / dt;",
+       "at": "frame"
+      },
+      {
+       "prefix": "128",
+       "text": "const az = (p.z - z0) / dt;",
+       "at": "frame+3"
+      },
+      {
+       "prefix": "133",
+       "text": "p.speed = Math.hypot(ax, az);",
+       "at": "Speed"
+      }
+     ]
+    },
+    {
+     "type": "bigNumber",
+     "at": "Not-2",
+     "text": "NaN",
+     "x": 1440,
+     "y": 110,
+     "size": 250,
+     "color": "red",
+     "align": "center"
+    },
+    {
+     "type": "steps",
+     "at": "zero",
+     "x": 1060,
+     "y": 440,
+     "w": 760,
+     "size": 30,
+     "items": [
+      {
+       "tool": "frame 1",
+       "text": "dt = 0 s",
+       "at": "zero"
+      },
+      {
+       "tool": "speed",
+       "text": "0 / 0 = NaN",
+       "at": "divided"
+      },
+      {
+       "tool": "animation",
+       "text": "swing stays NaN",
+       "at": "recovers"
+      },
+      {
+       "tool": "three.js",
+       "text": "walker is never drawn",
+       "at": "drawn",
+       "highlight": true
+      }
+     ]
+    },
+    {
+     "type": "terminal",
+     "at": "thirty",
+     "x": 120,
+     "y": 760,
+     "w": 860,
+     "title": "PLAIN-WALK",
+     "size": 28,
+     "rotate": 0.8,
+     "lines": [
+      {
+       "cmd": "npx vitest --run",
+       "verdict": "36 PASSED",
+       "ok": true,
+       "at": "thirty",
+       "output": "every test steps a fixed dt"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "at": "fixed",
+     "text": "TESTS PASS · GAME BROKEN",
+     "x": 1080,
+     "y": 910,
+     "size": 50,
+     "rotate": -4
+    }
+   ],
+   "narration": "So where did he go? On the first frame, the clock reports zero seconds. Speed becomes zero divided by zero. Not a number. The walk animation never recovers, so the walker is never drawn. And all thirty six tests still pass, because the tests use a fixed step."
+  },
+  {
+   "id": "kit",
+   "transition": "pushBottom",
+   "source": "packages/kit/src/loop.ts · npx vitest --run packages/kit: 18 files, 210 tests",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "WITH GAMEDNA · @GAMEDNA/KIT/LOOP",
+     "at": 10,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "headline",
+     "text": "Sixty ticks a second. / ==Never a zero-length step.==",
+     "y": 96,
+     "size": 80,
+     "lineHeight": 1.16
+    },
+    {
+     "type": "cutout",
+     "at": "Game",
+     "src": "media/helix.svg",
+     "x": 130,
+     "y": 380,
+     "w": 200,
+     "h": 533,
+     "rotate": -6
+    },
+    {
+     "type": "terminal",
+     "at": "loop-6",
+     "x": 420,
+     "y": 420,
+     "w": 960,
+     "title": "DNA-WALK · SRC/MAIN.TS",
+     "size": 28,
+     "rotate": -0.8,
+     "lines": [
+      {
+       "cmd": "runFixedStep({ hz: 60, tick, render })",
+       "at": "loop-6",
+       "output": "tick() only ever runs whole 1/60 s steps"
+      },
+      {
+       "cmd": "npx vitest --run packages/kit",
+       "at": "covered",
+       "verdict": "210 PASSED",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "type": "countUp",
+     "at": "hundred",
+     "x": 1630,
+     "y": 470,
+     "to": 210,
+     "size": 190,
+     "frames": 18,
+     "label": "KIT TESTS",
+     "align": "center"
+    },
+    {
+     "type": "tag",
+     "at": "written",
+     "x": 1460,
+     "y": 800,
+     "text": "WRITTEN ONCE",
+     "color": "yellow",
+     "size": 46,
+     "rotate": 3
+    }
+   ],
+   "narration": "Game DNA games run on the Kit's fixed-step loop, sixty ticks a second, and never a zero-length step. The hard parts are already written, and covered by two hundred and ten Kit tests."
+  },
+  {
+   "id": "numbers",
+   "transition": "pushRight",
+   "source": "Non-test TypeScript lines outside src/kit (wc -l). Racer 2,609 vs 1,795; walk 2,514 vs 1,535",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "LINES OF GAME CODE EACH BUILD WROTE ITSELF",
+     "at": 10,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "barChart",
+     "x": 140,
+     "w": 1120,
+     "baselineY": 940,
+     "maxHeight": 560,
+     "bars": [
+      {
+       "label": "RACER · PLAIN",
+       "value": 2609,
+       "color": "ink",
+       "at": "fewer"
+      },
+      {
+       "label": "RACER · GAMEDNA",
+       "value": 1795,
+       "color": "red",
+       "at": "Thirty"
+      },
+      {
+       "label": "WALK · PLAIN",
+       "value": 2514,
+       "color": "ink",
+       "at": "fewer+4"
+      },
+      {
+       "label": "WALK · GAMEDNA",
+       "value": 1535,
+       "color": "red",
+       "at": "nine"
+      }
+     ]
+    },
+    {
+     "type": "label",
+     "at": "fewer+6",
+     "x": 280,
+     "y": 318,
+     "text": "2,609",
+     "size": 46,
+     "font": "number",
+     "align": "center",
+     "color": "ink"
+    },
+    {
+     "type": "label",
+     "at": "Thirty+6",
+     "x": 560,
+     "y": 493,
+     "text": "1,795",
+     "size": 46,
+     "font": "number",
+     "align": "center",
+     "color": "red"
+    },
+    {
+     "type": "label",
+     "at": "fewer+10",
+     "x": 840,
+     "y": 338,
+     "text": "2,514",
+     "size": 46,
+     "font": "number",
+     "align": "center",
+     "color": "ink"
+    },
+    {
+     "type": "label",
+     "at": "nine+6",
+     "x": 1120,
+     "y": 549,
+     "text": "1,535",
+     "size": 46,
+     "font": "number",
+     "align": "center",
+     "color": "red"
+    },
+    {
+     "type": "countUp",
+     "at": "fifteen",
+     "x": 1590,
+     "y": 170,
+     "to": 15,
+     "size": 210,
+     "label": "KIT MODULES EACH",
+     "align": "center"
+    },
+    {
+     "type": "tag",
+     "at": "Thirty",
+     "x": 1400,
+     "y": 600,
+     "text": "-31% RACER",
+     "color": "red",
+     "size": 64,
+     "rotate": -3
+    },
+    {
+     "type": "tag",
+     "at": "nine",
+     "x": 1400,
+     "y": 760,
+     "text": "-39% WALK",
+     "color": "red",
+     "size": 64,
+     "rotate": 2
+    }
+   ],
+   "narration": "Across both games, the Game DNA builds imported fifteen Kit modules each. And they wrote fewer lines of their own. Thirty one percent fewer for the racer, thirty nine percent fewer for the walking game."
+  },
+  {
+   "id": "how",
+   "transition": "pushBottom",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "INSIDE GAMEDNA · THE DIRECTOR SKILL",
+     "at": 10,
+     "y": 44,
+     "size": 24,
+     "x": 120
+    },
+    {
+     "type": "headline",
+     "text": "Knowledge that / ==points at code.==",
+     "align": "left",
+     "x": 120,
+     "y": 96,
+     "size": 86,
+     "width": 760,
+     "at": "How"
+    },
+    {
+     "type": "steps",
+     "at": "fingerprints",
+     "x": 120,
+     "y": 400,
+     "w": 720,
+     "size": 34,
+     "items": [
+      {
+       "tool": "fingerprint",
+       "text": "three 0.170.0, tested",
+       "at": "fingerprints"
+      },
+      {
+       "tool": "contracts",
+       "text": "units, timestep, events",
+       "at": "Contracts"
+      },
+      {
+       "tool": "skill",
+       "text": "1 of 25, when needed",
+       "at": "decision"
+      },
+      {
+       "tool": "src/kit",
+       "text": "tested module, not prose",
+       "at": "tested",
+       "highlight": true
+      }
+     ]
+    },
+    {
+     "type": "terminal",
+     "at": "fingerprints",
+     "x": 920,
+     "y": 400,
+     "w": 900,
+     "title": "GAME-DNA",
+     "size": 27,
+     "rotate": 1,
+     "lines": [
+      {
+       "cmd": "node fingerprint.mjs",
+       "verdict": "THREE 0.170.0 · TESTED",
+       "ok": true,
+       "at": "fingerprints"
+      },
+      {
+       "cmd": "npm run check:knowledge",
+       "verdict": "25 SKILLS · 0 PROBLEMS",
+       "ok": true,
+       "at": "focused"
+      },
+      {
+       "cmd": "npx vitest --run",
+       "verdict": "347 PASSED",
+       "ok": true,
+       "at": "points"
+      }
+     ]
+    },
+    {
+     "type": "tag",
+     "at": "prose",
+     "x": 980,
+     "y": 760,
+     "text": "ALL 25 SKILL DESCRIPTIONS: ABOUT 2,100 TOKENS",
+     "color": "white",
+     "size": 28,
+     "rotate": -2,
+     "font": "typewriter"
+    }
+   ],
+   "narration": "How does it work? A Director skill fingerprints the project and writes Game Contracts. Then each decision opens one focused skill, out of twenty five, which points at tested code instead of prose."
+  },
+  {
+   "id": "kiro",
+   "transition": "pushRight",
+   "source": "game-dna/.kiro and integration/kiro · evaluations/delegation/README.md",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "BUILT WITH KIRO · .KIRO/ IS IN THE REPO",
+     "at": 10,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "headline",
+     "text": "Built with ==Kiro itself.==",
+     "y": 110,
+     "size": 92,
+     "wordAt": [
+      "built",
+      "with",
+      "Keero",
+      "itself"
+     ]
+    },
+    {
+     "type": "paperCard",
+     "at": "Specs",
+     "x": 110,
+     "y": 400,
+     "w": 400,
+     "h": 340,
+     "rotate": -2.5,
+     "seed": 2,
+     "fill": "white",
+     "kicker": ".KIRO/SPECS",
+     "title": "SPECS",
+     "titleSize": 60,
+     "body": "gamedna-mvp and gamedna-2: requirements, design and tasks for every phase",
+     "bodySize": 27
+    },
+    {
+     "type": "paperCard",
+     "at": "Steering",
+     "x": 545,
+     "y": 400,
+     "w": 400,
+     "h": 340,
+     "rotate": 1.5,
+     "seed": 5,
+     "fill": "white",
+     "kicker": ".KIRO/STEERING",
+     "title": "STEERING",
+     "titleSize": 60,
+     "body": "Five files: product, structure, tech, docs style, clean slate",
+     "bodySize": 27
+    },
+    {
+     "type": "paperCard",
+     "at": "Hooks",
+     "x": 980,
+     "y": 400,
+     "w": 400,
+     "h": 340,
+     "rotate": -1.5,
+     "seed": 8,
+     "fill": "yellow",
+     "kicker": ".KIRO/HOOKS",
+     "title": "HOOKS",
+     "titleSize": 60,
+     "body": "PostTaskExec and Stop run the regression suite",
+     "bodySize": 27
+    },
+    {
+     "type": "paperCard",
+     "at": "agents",
+     "x": 1415,
+     "y": 400,
+     "w": 400,
+     "h": 340,
+     "rotate": 2.5,
+     "seed": 13,
+     "fill": "white",
+     "kicker": "INTEGRATION/KIRO/AGENTS",
+     "title": "AGENTS",
+     "titleSize": 60,
+     "body": "Director + 9 specialists, each with its own skills",
+     "bodySize": 27
+    },
+    {
+     "type": "stamp",
+     "at": "scope",
+     "text": "0 OUT-OF-SCOPE WRITES",
+     "x": 1080,
+     "y": 880,
+     "size": 54,
+     "rotate": -4
+    }
+   ],
+   "narration": "Game DNA was built with Keero itself. Specs drove every phase. Steering holds the rules. Hooks run the regression suite again after each task. And ten custom agents split the work, with a scope check on every write."
+  },
+  {
+   "id": "skeleton",
+   "transition": "pushBottom",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "SKELETON CREW · ONE FOUNDATION, FOUR GAMES",
+     "at": 10,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "headline",
+     "text": "One skeleton, ==four games.==",
+     "y": 100,
+     "size": 92
+    },
+    {
+     "type": "polaroid",
+     "at": "Phaser",
+     "src": "media/gravity-shift.png",
+     "x": 90,
+     "y": 330,
+     "w": 380,
+     "rotate": -4,
+     "caption": "Gravity Shift · Phaser"
+    },
+    {
+     "type": "polaroid",
+     "at": "Phaser+8",
+     "src": "media/neon-survivor.png",
+     "x": 540,
+     "y": 400,
+     "w": 380,
+     "rotate": 3,
+     "caption": "Neon Survivor · Phaser"
+    },
+    {
+     "type": "polaroid",
+     "at": "three",
+     "src": "media/shipped-racer.png",
+     "x": 990,
+     "y": 330,
+     "w": 380,
+     "rotate": -2,
+     "caption": "Ridgeline Racer · three.js"
+    },
+    {
+     "type": "polaroid",
+     "at": "S",
+     "src": "media/shipped-walk.jpg",
+     "x": 1440,
+     "y": 400,
+     "w": 380,
+     "rotate": 4,
+     "caption": "Trail Walk · three.js"
+    },
+    {
+     "type": "stamp",
+     "at": "same",
+     "text": "SAME KIT",
+     "x": 820,
+     "y": 880,
+     "size": 72,
+     "rotate": -5
+    }
+   ],
+   "narration": "That is our Skeleton Crew entry. One skeleton, four games. Two Phaser games, and two three J S games, all built on the same Kit."
+  },
+  {
+   "id": "close",
+   "transition": "pushBottom",
+   "background": "black",
+   "minDuration": 236,
+   "elements": [
+    {
+     "type": "headline",
+     "text": "Kiro writes the code. / GameDNA gives it / ==the instincts of a game studio.==",
+     "align": "left",
+     "x": 150,
+     "y": 250,
+     "size": 92,
+     "lineHeight": 1.2,
+     "wordAt": [
+      "Keero",
+      "writes",
+      "the",
+      "code",
+      "Game",
+      "gives",
+      "it",
+      "the#2",
+      "instincts",
+      "of",
+      "a",
+      "game#2",
+      "studio"
+     ]
+    },
+    {
+     "type": "typewriter",
+     "text": "GITHUB.COM/BALA2006/GAME-DNA · MIT · KIROWEEN 2026",
+     "at": "studio+6",
+     "x": 156,
+     "y": 800,
+     "size": 26,
+     "color": "onBlack"
+    }
+   ],
+   "narration": "Keero writes the code. Game DNA gives it the instincts of a game studio."
+  }
+ ],
+ "voiceover": {
+  "hook": {
+   "audio": "voice/hook.wav",
+   "duration": 6.407,
+   "words": [
+    {
+     "text": "Ask",
+     "start": 0.262,
+     "end": 0.562
+    },
+    {
+     "text": "an",
+     "start": 0.587,
+     "end": 0.662
+    },
+    {
+     "text": "AI",
+     "start": 0.762,
+     "end": 1.287
+    },
+    {
+     "text": "for",
+     "start": 1.337,
+     "end": 1.537
+    },
+    {
+     "text": "a",
+     "start": 1.612,
+     "end": 1.812
+    },
+    {
+     "text": "3D",
+     "start": 1.862,
+     "end": 2.037
+    },
+    {
+     "text": "game,",
+     "start": 2.087,
+     "end": 2.637
+    },
+    {
+     "text": "and",
+     "start": 2.762,
+     "end": 2.837
+    },
+    {
+     "text": "it",
+     "start": 2.862,
+     "end": 2.912
+    },
+    {
+     "text": "will",
+     "start": 2.937,
+     "end": 3.037
+    },
+    {
+     "text": "pass",
+     "start": 3.112,
+     "end": 3.387
+    },
+    {
+     "text": "its",
+     "start": 3.412,
+     "end": 3.512
+    },
+    {
+     "text": "own",
+     "start": 3.562,
+     "end": 3.762
+    },
+    {
+     "text": "tests.",
+     "start": 3.837,
+     "end": 4.608
+    },
+    {
+     "text": "Then",
+     "start": 5.022,
+     "end": 5.222
+    },
+    {
+     "text": "you",
+     "start": 5.272,
+     "end": 5.347
+    },
+    {
+     "text": "press",
+     "start": 5.397,
+     "end": 5.672
+    },
+    {
+     "text": "play.",
+     "start": 5.747,
+     "end": 6.397
+    }
+   ]
+  },
+  "setup": {
+   "audio": "voice/setup.wav",
+   "duration": 11.007,
+   "words": [
+    {
+     "text": "So",
+     "start": 0.215,
+     "end": 0.315
+    },
+    {
+     "text": "we",
+     "start": 0.365,
+     "end": 0.44
+    },
+    {
+     "text": "ran",
+     "start": 0.515,
+     "end": 0.79
+    },
+    {
+     "text": "an",
+     "start": 0.815,
+     "end": 0.865
+    },
+    {
+     "text": "experiment.",
+     "start": 0.915,
+     "end": 1.94
+    },
+    {
+     "text": "Same",
+     "start": 2.423,
+     "end": 2.673
+    },
+    {
+     "text": "brief,",
+     "start": 2.723,
+     "end": 3.023
+    },
+    {
+     "text": "same",
+     "start": 3.098,
+     "end": 3.348
+    },
+    {
+     "text": "Keero,",
+     "start": 3.398,
+     "end": 3.748
+    },
+    {
+     "text": "same",
+     "start": 3.823,
+     "end": 4.073
+    },
+    {
+     "text": "model,",
+     "start": 4.123,
+     "end": 4.648
+    },
+    {
+     "text": "one",
+     "start": 4.773,
+     "end": 4.948
+    },
+    {
+     "text": "run",
+     "start": 4.998,
+     "end": 5.198
+    },
+    {
+     "text": "each.",
+     "start": 5.248,
+     "end": 5.895
+    },
+    {
+     "text": "One",
+     "start": 6.334,
+     "end": 6.534
+    },
+    {
+     "text": "project",
+     "start": 6.584,
+     "end": 7.059
+    },
+    {
+     "text": "starts",
+     "start": 7.109,
+     "end": 7.459
+    },
+    {
+     "text": "empty.",
+     "start": 7.534,
+     "end": 8.269
+    },
+    {
+     "text": "The",
+     "start": 8.616,
+     "end": 8.716
+    },
+    {
+     "text": "other",
+     "start": 8.766,
+     "end": 8.991
+    },
+    {
+     "text": "has",
+     "start": 9.041,
+     "end": 9.191
+    },
+    {
+     "text": "Game",
+     "start": 9.241,
+     "end": 9.516
+    },
+    {
+     "text": "DNA",
+     "start": 9.566,
+     "end": 10.041
+    },
+    {
+     "text": "installed.",
+     "start": 10.091,
+     "end": 11.007
+    }
+   ]
+  },
+  "race": {
+   "audio": "voice/race.wav",
+   "duration": 19.647,
+   "words": [
+    {
+     "text": "Game",
+     "start": 0.176,
+     "end": 0.426
+    },
+    {
+     "text": "one",
+     "start": 0.476,
+     "end": 0.726
+    },
+    {
+     "text": "is",
+     "start": 0.801,
+     "end": 0.876
+    },
+    {
+     "text": "a",
+     "start": 0.901,
+     "end": 0.951
+    },
+    {
+     "text": "racer.",
+     "start": 1.001,
+     "end": 1.771
+    },
+    {
+     "text": "Both",
+     "start": 2.124,
+     "end": 2.399
+    },
+    {
+     "text": "builds",
+     "start": 2.449,
+     "end": 2.749
+    },
+    {
+     "text": "pass",
+     "start": 2.824,
+     "end": 3.174
+    },
+    {
+     "text": "every",
+     "start": 3.249,
+     "end": 3.499
+    },
+    {
+     "text": "test,",
+     "start": 3.574,
+     "end": 4.249
+    },
+    {
+     "text": "and",
+     "start": 4.424,
+     "end": 4.499
+    },
+    {
+     "text": "both",
+     "start": 4.574,
+     "end": 4.899
+    },
+    {
+     "text": "drive",
+     "start": 4.974,
+     "end": 5.274
+    },
+    {
+     "text": "themselves",
+     "start": 5.324,
+     "end": 5.774
+    },
+    {
+     "text": "around",
+     "start": 5.824,
+     "end": 6.074
+    },
+    {
+     "text": "the",
+     "start": 6.099,
+     "end": 6.149
+    },
+    {
+     "text": "track.",
+     "start": 6.224,
+     "end": 6.748
+    },
+    {
+     "text": "Without",
+     "start": 7.162,
+     "end": 7.512
+    },
+    {
+     "text": "Game",
+     "start": 7.562,
+     "end": 7.862
+    },
+    {
+     "text": "DNA,",
+     "start": 7.912,
+     "end": 8.737
+    },
+    {
+     "text": "you",
+     "start": 8.887,
+     "end": 8.962
+    },
+    {
+     "text": "get",
+     "start": 9.012,
+     "end": 9.162
+    },
+    {
+     "text": "flat",
+     "start": 9.237,
+     "end": 9.512
+    },
+    {
+     "text": "light",
+     "start": 9.562,
+     "end": 9.862
+    },
+    {
+     "text": "and",
+     "start": 9.912,
+     "end": 9.987
+    },
+    {
+     "text": "a",
+     "start": 10.012,
+     "end": 10.037
+    },
+    {
+     "text": "boxy",
+     "start": 10.087,
+     "end": 10.487
+    },
+    {
+     "text": "car.",
+     "start": 10.562,
+     "end": 11.149
+    },
+    {
+     "text": "With",
+     "start": 11.585,
+     "end": 11.735
+    },
+    {
+     "text": "Game",
+     "start": 11.785,
+     "end": 12.06
+    },
+    {
+     "text": "DNA,",
+     "start": 12.135,
+     "end": 13.01
+    },
+    {
+     "text": "the",
+     "start": 13.135,
+     "end": 13.21
+    },
+    {
+     "text": "Kit's",
+     "start": 13.285,
+     "end": 13.535
+    },
+    {
+     "text": "lit",
+     "start": 13.61,
+     "end": 13.785
+    },
+    {
+     "text": "stage",
+     "start": 13.86,
+     "end": 14.31
+    },
+    {
+     "text": "adds",
+     "start": 14.385,
+     "end": 14.61
+    },
+    {
+     "text": "sky,",
+     "start": 14.685,
+     "end": 15.36
+    },
+    {
+     "text": "sun",
+     "start": 15.535,
+     "end": 15.785
+    },
+    {
+     "text": "shadows",
+     "start": 15.885,
+     "end": 16.36
+    },
+    {
+     "text": "and",
+     "start": 16.41,
+     "end": 16.485
+    },
+    {
+     "text": "fog,",
+     "start": 16.585,
+     "end": 17.16
+    },
+    {
+     "text": "around",
+     "start": 17.31,
+     "end": 17.535
+    },
+    {
+     "text": "a",
+     "start": 17.56,
+     "end": 17.585
+    },
+    {
+     "text": "coupe",
+     "start": 17.66,
+     "end": 17.91
+    },
+    {
+     "text": "built",
+     "start": 17.96,
+     "end": 18.185
+    },
+    {
+     "text": "to",
+     "start": 18.235,
+     "end": 18.31
+    },
+    {
+     "text": "real",
+     "start": 18.385,
+     "end": 18.71
+    },
+    {
+     "text": "dimensions.",
+     "start": 18.76,
+     "end": 19.647
+    }
+   ]
+  },
+  "cockpit": {
+   "audio": "voice/cockpit.wav",
+   "duration": 13.005,
+   "words": [
+    {
+     "text": "Now",
+     "start": 0.194,
+     "end": 0.419
+    },
+    {
+     "text": "press",
+     "start": 0.469,
+     "end": 0.644
+    },
+    {
+     "text": "C",
+     "start": 0.644,
+     "end": 0.869
+    },
+    {
+     "text": "for",
+     "start": 0.869,
+     "end": 1.069
+    },
+    {
+     "text": "the",
+     "start": 1.069,
+     "end": 1.194
+    },
+    {
+     "text": "cockpit.",
+     "start": 1.194,
+     "end": 1.969
+    },
+    {
+     "text": "Without",
+     "start": 2.288,
+     "end": 2.638
+    },
+    {
+     "text": "Game",
+     "start": 2.713,
+     "end": 2.963
+    },
+    {
+     "text": "DNA,",
+     "start": 2.963,
+     "end": 3.663
+    },
+    {
+     "text": "a",
+     "start": 3.663,
+     "end": 4.213
+    },
+    {
+     "text": "glowing",
+     "start": 4.288,
+     "end": 4.688
+    },
+    {
+     "text": "hood",
+     "start": 4.738,
+     "end": 4.963
+    },
+    {
+     "text": "fills",
+     "start": 5.038,
+     "end": 5.263
+    },
+    {
+     "text": "a",
+     "start": 5.263,
+     "end": 5.538
+    },
+    {
+     "text": "third",
+     "start": 5.538,
+     "end": 5.763
+    },
+    {
+     "text": "of",
+     "start": 5.763,
+     "end": 5.838
+    },
+    {
+     "text": "the",
+     "start": 5.838,
+     "end": 5.863
+    },
+    {
+     "text": "screen.",
+     "start": 5.938,
+     "end": 6.577
+    },
+    {
+     "text": "With",
+     "start": 6.991,
+     "end": 7.141
+    },
+    {
+     "text": "Game",
+     "start": 7.191,
+     "end": 7.466
+    },
+    {
+     "text": "DNA,",
+     "start": 7.541,
+     "end": 8.341
+    },
+    {
+     "text": "the",
+     "start": 8.466,
+     "end": 8.541
+    },
+    {
+     "text": "camera",
+     "start": 8.616,
+     "end": 8.966
+    },
+    {
+     "text": "sits",
+     "start": 9.041,
+     "end": 9.241
+    },
+    {
+     "text": "at",
+     "start": 9.266,
+     "end": 9.316
+    },
+    {
+     "text": "the",
+     "start": 9.341,
+     "end": 9.391
+    },
+    {
+     "text": "driver's",
+     "start": 9.441,
+     "end": 9.916
+    },
+    {
+     "text": "eye,",
+     "start": 9.991,
+     "end": 10.416
+    },
+    {
+     "text": "behind",
+     "start": 10.516,
+     "end": 10.891
+    },
+    {
+     "text": "a",
+     "start": 10.916,
+     "end": 10.966
+    },
+    {
+     "text": "dash,",
+     "start": 11.041,
+     "end": 11.466
+    },
+    {
+     "text": "pillars",
+     "start": 11.566,
+     "end": 12.016
+    },
+    {
+     "text": "and",
+     "start": 12.066,
+     "end": 12.141
+    },
+    {
+     "text": "a",
+     "start": 12.166,
+     "end": 12.216
+    },
+    {
+     "text": "mirror.",
+     "start": 12.291,
+     "end": 13.005
+    }
+   ]
+  },
+  "walk": {
+   "audio": "voice/walk.wav",
+   "duration": 17.315,
+   "words": [
+    {
+     "text": "Game",
+     "start": 0.109,
+     "end": 0.359
+    },
+    {
+     "text": "two",
+     "start": 0.434,
+     "end": 0.684
+    },
+    {
+     "text": "is",
+     "start": 0.734,
+     "end": 0.809
+    },
+    {
+     "text": "a",
+     "start": 0.834,
+     "end": 0.884
+    },
+    {
+     "text": "walk",
+     "start": 0.959,
+     "end": 1.234
+    },
+    {
+     "text": "through",
+     "start": 1.284,
+     "end": 1.409
+    },
+    {
+     "text": "a",
+     "start": 1.434,
+     "end": 1.459
+    },
+    {
+     "text": "valley,",
+     "start": 1.509,
+     "end": 2.084
+    },
+    {
+     "text": "in",
+     "start": 2.259,
+     "end": 2.384
+    },
+    {
+     "text": "third",
+     "start": 2.484,
+     "end": 2.759
+    },
+    {
+     "text": "person.",
+     "start": 2.809,
+     "end": 3.499
+    },
+    {
+     "text": "Without",
+     "start": 3.913,
+     "end": 4.263
+    },
+    {
+     "text": "Game",
+     "start": 4.313,
+     "end": 4.588
+    },
+    {
+     "text": "DNA,",
+     "start": 4.638,
+     "end": 5.413
+    },
+    {
+     "text": "there",
+     "start": 5.538,
+     "end": 5.663
+    },
+    {
+     "text": "is",
+     "start": 5.713,
+     "end": 5.813
+    },
+    {
+     "text": "no",
+     "start": 5.888,
+     "end": 6.063
+    },
+    {
+     "text": "person.",
+     "start": 6.138,
+     "end": 6.876
+    },
+    {
+     "text": "With",
+     "start": 7.226,
+     "end": 7.376
+    },
+    {
+     "text": "Game",
+     "start": 7.426,
+     "end": 7.701
+    },
+    {
+     "text": "DNA,",
+     "start": 7.776,
+     "end": 8.776
+    },
+    {
+     "text": "a",
+     "start": 8.976,
+     "end": 9.026
+    },
+    {
+     "text": "walker",
+     "start": 9.101,
+     "end": 9.476
+    },
+    {
+     "text": "one",
+     "start": 9.551,
+     "end": 9.826
+    },
+    {
+     "text": "point",
+     "start": 9.901,
+     "end": 10.251
+    },
+    {
+     "text": "seven",
+     "start": 10.326,
+     "end": 10.626
+    },
+    {
+     "text": "five",
+     "start": 10.701,
+     "end": 11.026
+    },
+    {
+     "text": "meters",
+     "start": 11.076,
+     "end": 11.401
+    },
+    {
+     "text": "tall,",
+     "start": 11.476,
+     "end": 12.151
+    },
+    {
+     "text": "built",
+     "start": 12.301,
+     "end": 12.526
+    },
+    {
+     "text": "from",
+     "start": 12.576,
+     "end": 12.726
+    },
+    {
+     "text": "measured",
+     "start": 12.801,
+     "end": 13.126
+    },
+    {
+     "text": "body",
+     "start": 13.176,
+     "end": 13.476
+    },
+    {
+     "text": "proportions,",
+     "start": 13.526,
+     "end": 14.526
+    },
+    {
+     "text": "strolls",
+     "start": 14.726,
+     "end": 15.176
+    },
+    {
+     "text": "past",
+     "start": 15.251,
+     "end": 15.551
+    },
+    {
+     "text": "a",
+     "start": 15.576,
+     "end": 15.626
+    },
+    {
+     "text": "parked",
+     "start": 15.701,
+     "end": 16.051
+    },
+    {
+     "text": "car",
+     "start": 16.126,
+     "end": 16.451
+    },
+    {
+     "text": "into",
+     "start": 16.476,
+     "end": 16.626
+    },
+    {
+     "text": "the",
+     "start": 16.676,
+     "end": 16.726
+    },
+    {
+     "text": "village.",
+     "start": 16.776,
+     "end": 17.315
+    }
+   ]
+  },
+  "bug": {
+   "audio": "voice/bug.wav",
+   "duration": 19.852,
+   "words": [
+    {
+     "text": "So",
+     "start": 0.215,
+     "end": 0.365
+    },
+    {
+     "text": "where",
+     "start": 0.44,
+     "end": 0.59
+    },
+    {
+     "text": "did",
+     "start": 0.615,
+     "end": 0.715
+    },
+    {
+     "text": "he",
+     "start": 0.74,
+     "end": 0.815
+    },
+    {
+     "text": "go?",
+     "start": 0.89,
+     "end": 1.565
+    },
+    {
+     "text": "On",
+     "start": 2.039,
+     "end": 2.164
+    },
+    {
+     "text": "the",
+     "start": 2.164,
+     "end": 2.289
+    },
+    {
+     "text": "first",
+     "start": 2.289,
+     "end": 2.664
+    },
+    {
+     "text": "frame,",
+     "start": 2.664,
+     "end": 3.189
+    },
+    {
+     "text": "the",
+     "start": 3.189,
+     "end": 3.314
+    },
+    {
+     "text": "clock",
+     "start": 3.314,
+     "end": 3.589
+    },
+    {
+     "text": "reports",
+     "start": 3.639,
+     "end": 4.089
+    },
+    {
+     "text": "zero",
+     "start": 4.164,
+     "end": 4.514
+    },
+    {
+     "text": "seconds.",
+     "start": 4.589,
+     "end": 5.319
+    },
+    {
+     "text": "Speed",
+     "start": 5.754,
+     "end": 6.079
+    },
+    {
+     "text": "becomes",
+     "start": 6.129,
+     "end": 6.479
+    },
+    {
+     "text": "zero",
+     "start": 6.579,
+     "end": 6.954
+    },
+    {
+     "text": "divided",
+     "start": 7.004,
+     "end": 7.504
+    },
+    {
+     "text": "by",
+     "start": 7.554,
+     "end": 7.754
+    },
+    {
+     "text": "zero.",
+     "start": 7.829,
+     "end": 8.629
+    },
+    {
+     "text": "Not",
+     "start": 9.114,
+     "end": 9.314
+    },
+    {
+     "text": "a",
+     "start": 9.314,
+     "end": 9.514
+    },
+    {
+     "text": "number.",
+     "start": 9.514,
+     "end": 10.114
+    },
+    {
+     "text": "The",
+     "start": 10.436,
+     "end": 10.511
+    },
+    {
+     "text": "walk",
+     "start": 10.586,
+     "end": 10.861
+    },
+    {
+     "text": "animation",
+     "start": 10.911,
+     "end": 11.536
+    },
+    {
+     "text": "never",
+     "start": 11.611,
+     "end": 11.861
+    },
+    {
+     "text": "recovers,",
+     "start": 11.911,
+     "end": 12.761
+    },
+    {
+     "text": "so",
+     "start": 12.936,
+     "end": 13.036
+    },
+    {
+     "text": "the",
+     "start": 13.061,
+     "end": 13.136
+    },
+    {
+     "text": "walker",
+     "start": 13.211,
+     "end": 13.636
+    },
+    {
+     "text": "is",
+     "start": 13.686,
+     "end": 13.786
+    },
+    {
+     "text": "never",
+     "start": 13.861,
+     "end": 14.086
+    },
+    {
+     "text": "drawn.",
+     "start": 14.161,
+     "end": 14.704
+    },
+    {
+     "text": "And",
+     "start": 15.139,
+     "end": 15.214
+    },
+    {
+     "text": "all",
+     "start": 15.264,
+     "end": 15.464
+    },
+    {
+     "text": "thirty",
+     "start": 15.564,
+     "end": 15.789
+    },
+    {
+     "text": "six",
+     "start": 15.864,
+     "end": 16.089
+    },
+    {
+     "text": "tests",
+     "start": 16.139,
+     "end": 16.414
+    },
+    {
+     "text": "still",
+     "start": 16.464,
+     "end": 16.689
+    },
+    {
+     "text": "pass,",
+     "start": 16.764,
+     "end": 17.464
+    },
+    {
+     "text": "because",
+     "start": 17.614,
+     "end": 17.864
+    },
+    {
+     "text": "the",
+     "start": 17.914,
+     "end": 17.989
+    },
+    {
+     "text": "tests",
+     "start": 18.064,
+     "end": 18.464
+    },
+    {
+     "text": "use",
+     "start": 18.514,
+     "end": 18.689
+    },
+    {
+     "text": "a",
+     "start": 18.714,
+     "end": 18.764
+    },
+    {
+     "text": "fixed",
+     "start": 18.864,
+     "end": 19.139
+    },
+    {
+     "text": "step.",
+     "start": 19.214,
+     "end": 19.852
+    }
+   ]
+  },
+  "kit": {
+   "audio": "voice/kit.wav",
+   "duration": 13.063,
+   "words": [
+    {
+     "text": "Game",
+     "start": 0.24,
+     "end": 0.54
+    },
+    {
+     "text": "DNA",
+     "start": 0.615,
+     "end": 1.115
+    },
+    {
+     "text": "games",
+     "start": 1.115,
+     "end": 1.44
+    },
+    {
+     "text": "run",
+     "start": 1.44,
+     "end": 1.74
+    },
+    {
+     "text": "on",
+     "start": 1.74,
+     "end": 1.94
+    },
+    {
+     "text": "the",
+     "start": 1.94,
+     "end": 2.015
+    },
+    {
+     "text": "Kit's",
+     "start": 2.09,
+     "end": 2.34
+    },
+    {
+     "text": "fixed-step",
+     "start": 2.415,
+     "end": 2.89
+    },
+    {
+     "text": "loop,",
+     "start": 2.89,
+     "end": 3.19
+    },
+    {
+     "text": "sixty",
+     "start": 3.19,
+     "end": 4.04
+    },
+    {
+     "text": "ticks",
+     "start": 4.04,
+     "end": 4.39
+    },
+    {
+     "text": "a",
+     "start": 4.39,
+     "end": 4.515
+    },
+    {
+     "text": "second,",
+     "start": 4.615,
+     "end": 5.24
+    },
+    {
+     "text": "and",
+     "start": 5.39,
+     "end": 5.465
+    },
+    {
+     "text": "never",
+     "start": 5.54,
+     "end": 5.765
+    },
+    {
+     "text": "a",
+     "start": 5.765,
+     "end": 6.065
+    },
+    {
+     "text": "zero-length",
+     "start": 6.065,
+     "end": 6.74
+    },
+    {
+     "text": "step.",
+     "start": 6.815,
+     "end": 7.467
+    },
+    {
+     "text": "The",
+     "start": 7.856,
+     "end": 7.956
+    },
+    {
+     "text": "hard",
+     "start": 8.006,
+     "end": 8.331
+    },
+    {
+     "text": "parts",
+     "start": 8.381,
+     "end": 8.756
+    },
+    {
+     "text": "are",
+     "start": 8.806,
+     "end": 8.906
+    },
+    {
+     "text": "already",
+     "start": 8.981,
+     "end": 9.306
+    },
+    {
+     "text": "written,",
+     "start": 9.381,
+     "end": 10.031
+    },
+    {
+     "text": "and",
+     "start": 10.206,
+     "end": 10.281
+    },
+    {
+     "text": "covered",
+     "start": 10.356,
+     "end": 10.681
+    },
+    {
+     "text": "by",
+     "start": 10.731,
+     "end": 10.881
+    },
+    {
+     "text": "two",
+     "start": 10.981,
+     "end": 11.181
+    },
+    {
+     "text": "hundred",
+     "start": 11.231,
+     "end": 11.581
+    },
+    {
+     "text": "and",
+     "start": 11.606,
+     "end": 11.681
+    },
+    {
+     "text": "ten",
+     "start": 11.756,
+     "end": 11.981
+    },
+    {
+     "text": "Kit",
+     "start": 12.056,
+     "end": 12.256
+    },
+    {
+     "text": "tests.",
+     "start": 12.331,
+     "end": 13.063
+    }
+   ]
+  },
+  "numbers": {
+   "audio": "voice/numbers.wav",
+   "duration": 13.517,
+   "words": [
+    {
+     "text": "Across",
+     "start": 0.151,
+     "end": 0.501
+    },
+    {
+     "text": "both",
+     "start": 0.576,
+     "end": 0.826
+    },
+    {
+     "text": "games,",
+     "start": 0.876,
+     "end": 1.526
+    },
+    {
+     "text": "the",
+     "start": 1.651,
+     "end": 1.726
+    },
+    {
+     "text": "Game",
+     "start": 1.801,
+     "end": 2.101
+    },
+    {
+     "text": "DNA",
+     "start": 2.176,
+     "end": 2.676
+    },
+    {
+     "text": "builds",
+     "start": 2.726,
+     "end": 3.026
+    },
+    {
+     "text": "imported",
+     "start": 3.076,
+     "end": 3.526
+    },
+    {
+     "text": "fifteen",
+     "start": 3.601,
+     "end": 4.001
+    },
+    {
+     "text": "Kit",
+     "start": 4.051,
+     "end": 4.251
+    },
+    {
+     "text": "modules",
+     "start": 4.301,
+     "end": 4.776
+    },
+    {
+     "text": "each.",
+     "start": 4.851,
+     "end": 5.269
+    },
+    {
+     "text": "And",
+     "start": 5.662,
+     "end": 5.737
+    },
+    {
+     "text": "they",
+     "start": 5.762,
+     "end": 5.837
+    },
+    {
+     "text": "wrote",
+     "start": 5.887,
+     "end": 6.112
+    },
+    {
+     "text": "fewer",
+     "start": 6.212,
+     "end": 6.462
+    },
+    {
+     "text": "lines",
+     "start": 6.512,
+     "end": 6.887
+    },
+    {
+     "text": "of",
+     "start": 6.912,
+     "end": 6.962
+    },
+    {
+     "text": "their",
+     "start": 6.987,
+     "end": 7.137
+    },
+    {
+     "text": "own.",
+     "start": 7.212,
+     "end": 7.836
+    },
+    {
+     "text": "Thirty",
+     "start": 8.19,
+     "end": 8.515
+    },
+    {
+     "text": "one",
+     "start": 8.59,
+     "end": 8.715
+    },
+    {
+     "text": "percent",
+     "start": 8.715,
+     "end": 9.14
+    },
+    {
+     "text": "fewer",
+     "start": 9.14,
+     "end": 9.54
+    },
+    {
+     "text": "for",
+     "start": 9.54,
+     "end": 9.765
+    },
+    {
+     "text": "the",
+     "start": 9.765,
+     "end": 9.815
+    },
+    {
+     "text": "racer,",
+     "start": 9.865,
+     "end": 10.64
+    },
+    {
+     "text": "thirty",
+     "start": 10.865,
+     "end": 11.09
+    },
+    {
+     "text": "nine",
+     "start": 11.14,
+     "end": 11.39
+    },
+    {
+     "text": "percent",
+     "start": 11.44,
+     "end": 11.765
+    },
+    {
+     "text": "fewer",
+     "start": 11.765,
+     "end": 12.19
+    },
+    {
+     "text": "for",
+     "start": 12.19,
+     "end": 12.49
+    },
+    {
+     "text": "the",
+     "start": 12.49,
+     "end": 12.615
+    },
+    {
+     "text": "walking",
+     "start": 12.615,
+     "end": 12.94
+    },
+    {
+     "text": "game.",
+     "start": 12.99,
+     "end": 13.517
+    }
+   ]
+  },
+  "how": {
+   "audio": "voice/how.wav",
+   "duration": 14.051,
+   "words": [
+    {
+     "text": "How",
+     "start": 0.194,
+     "end": 0.369
+    },
+    {
+     "text": "does",
+     "start": 0.394,
+     "end": 0.519
+    },
+    {
+     "text": "it",
+     "start": 0.569,
+     "end": 0.669
+    },
+    {
+     "text": "work?",
+     "start": 0.744,
+     "end": 1.394
+    },
+    {
+     "text": "A",
+     "start": 1.822,
+     "end": 1.872
+    },
+    {
+     "text": "Director",
+     "start": 1.922,
+     "end": 2.347
+    },
+    {
+     "text": "skill",
+     "start": 2.422,
+     "end": 2.997
+    },
+    {
+     "text": "fingerprints",
+     "start": 3.122,
+     "end": 3.622
+    },
+    {
+     "text": "the",
+     "start": 3.647,
+     "end": 3.697
+    },
+    {
+     "text": "project",
+     "start": 3.747,
+     "end": 4.272
+    },
+    {
+     "text": "and",
+     "start": 4.297,
+     "end": 4.372
+    },
+    {
+     "text": "writes",
+     "start": 4.422,
+     "end": 4.697
+    },
+    {
+     "text": "Game",
+     "start": 4.747,
+     "end": 4.972
+    },
+    {
+     "text": "Contracts.",
+     "start": 5.022,
+     "end": 5.937
+    },
+    {
+     "text": "Then",
+     "start": 6.398,
+     "end": 6.623
+    },
+    {
+     "text": "each",
+     "start": 6.698,
+     "end": 6.923
+    },
+    {
+     "text": "decision",
+     "start": 6.973,
+     "end": 7.448
+    },
+    {
+     "text": "opens",
+     "start": 7.498,
+     "end": 7.898
+    },
+    {
+     "text": "one",
+     "start": 7.973,
+     "end": 8.173
+    },
+    {
+     "text": "focused",
+     "start": 8.273,
+     "end": 8.673
+    },
+    {
+     "text": "skill,",
+     "start": 8.748,
+     "end": 9.423
+    },
+    {
+     "text": "out",
+     "start": 9.573,
+     "end": 9.698
+    },
+    {
+     "text": "of",
+     "start": 9.698,
+     "end": 9.773
+    },
+    {
+     "text": "twenty",
+     "start": 9.848,
+     "end": 10.123
+    },
+    {
+     "text": "five,",
+     "start": 10.198,
+     "end": 10.898
+    },
+    {
+     "text": "which",
+     "start": 11.023,
+     "end": 11.198
+    },
+    {
+     "text": "points",
+     "start": 11.273,
+     "end": 11.598
+    },
+    {
+     "text": "at",
+     "start": 11.648,
+     "end": 11.748
+    },
+    {
+     "text": "tested",
+     "start": 11.823,
+     "end": 12.198
+    },
+    {
+     "text": "code",
+     "start": 12.273,
+     "end": 12.673
+    },
+    {
+     "text": "instead",
+     "start": 12.723,
+     "end": 13.023
+    },
+    {
+     "text": "of",
+     "start": 13.048,
+     "end": 13.123
+    },
+    {
+     "text": "prose.",
+     "start": 13.198,
+     "end": 14.051
+    }
+   ]
+  },
+  "kiro": {
+   "audio": "voice/kiro.wav",
+   "duration": 15.963,
+   "words": [
+    {
+     "text": "Game",
+     "start": 0.176,
+     "end": 0.426
+    },
+    {
+     "text": "DNA",
+     "start": 0.476,
+     "end": 1.126
+    },
+    {
+     "text": "was",
+     "start": 1.176,
+     "end": 1.301
+    },
+    {
+     "text": "built",
+     "start": 1.376,
+     "end": 1.601
+    },
+    {
+     "text": "with",
+     "start": 1.626,
+     "end": 1.751
+    },
+    {
+     "text": "Keero",
+     "start": 1.826,
+     "end": 2.151
+    },
+    {
+     "text": "itself.",
+     "start": 2.201,
+     "end": 2.987
+    },
+    {
+     "text": "Specs",
+     "start": 3.358,
+     "end": 3.683
+    },
+    {
+     "text": "drove",
+     "start": 3.733,
+     "end": 4.008
+    },
+    {
+     "text": "every",
+     "start": 4.058,
+     "end": 4.308
+    },
+    {
+     "text": "phase.",
+     "start": 4.383,
+     "end": 5.148
+    },
+    {
+     "text": "Steering",
+     "start": 5.544,
+     "end": 5.944
+    },
+    {
+     "text": "holds",
+     "start": 5.994,
+     "end": 6.294
+    },
+    {
+     "text": "the",
+     "start": 6.319,
+     "end": 6.394
+    },
+    {
+     "text": "rules.",
+     "start": 6.469,
+     "end": 7.245
+    },
+    {
+     "text": "Hooks",
+     "start": 7.634,
+     "end": 7.884
+    },
+    {
+     "text": "run",
+     "start": 7.959,
+     "end": 8.134
+    },
+    {
+     "text": "the",
+     "start": 8.159,
+     "end": 8.209
+    },
+    {
+     "text": "regression",
+     "start": 8.259,
+     "end": 8.784
+    },
+    {
+     "text": "suite",
+     "start": 8.884,
+     "end": 9.109
+    },
+    {
+     "text": "again",
+     "start": 9.159,
+     "end": 9.509
+    },
+    {
+     "text": "after",
+     "start": 9.584,
+     "end": 9.834
+    },
+    {
+     "text": "each",
+     "start": 9.884,
+     "end": 10.109
+    },
+    {
+     "text": "task.",
+     "start": 10.184,
+     "end": 10.909
+    },
+    {
+     "text": "And",
+     "start": 11.339,
+     "end": 11.439
+    },
+    {
+     "text": "ten",
+     "start": 11.514,
+     "end": 11.789
+    },
+    {
+     "text": "custom",
+     "start": 11.864,
+     "end": 12.239
+    },
+    {
+     "text": "agents",
+     "start": 12.289,
+     "end": 12.664
+    },
+    {
+     "text": "split",
+     "start": 12.739,
+     "end": 13.014
+    },
+    {
+     "text": "the",
+     "start": 13.064,
+     "end": 13.139
+    },
+    {
+     "text": "work,",
+     "start": 13.214,
+     "end": 13.814
+    },
+    {
+     "text": "with",
+     "start": 13.964,
+     "end": 14.064
+    },
+    {
+     "text": "a",
+     "start": 14.089,
+     "end": 14.139
+    },
+    {
+     "text": "scope",
+     "start": 14.214,
+     "end": 14.539
+    },
+    {
+     "text": "check",
+     "start": 14.614,
+     "end": 14.889
+    },
+    {
+     "text": "on",
+     "start": 14.914,
+     "end": 15.039
+    },
+    {
+     "text": "every",
+     "start": 15.089,
+     "end": 15.339
+    },
+    {
+     "text": "write.",
+     "start": 15.414,
+     "end": 15.963
+    }
+   ]
+  },
+  "skeleton": {
+   "audio": "voice/skeleton.wav",
+   "duration": 9.549,
+   "words": [
+    {
+     "text": "That",
+     "start": 0.194,
+     "end": 0.344
+    },
+    {
+     "text": "is",
+     "start": 0.369,
+     "end": 0.419
+    },
+    {
+     "text": "our",
+     "start": 0.444,
+     "end": 0.544
+    },
+    {
+     "text": "Skeleton",
+     "start": 0.619,
+     "end": 1.094
+    },
+    {
+     "text": "Crew",
+     "start": 1.169,
+     "end": 1.369
+    },
+    {
+     "text": "entry.",
+     "start": 1.419,
+     "end": 2.194
+    },
+    {
+     "text": "One",
+     "start": 2.636,
+     "end": 2.836
+    },
+    {
+     "text": "skeleton,",
+     "start": 2.886,
+     "end": 3.361
+    },
+    {
+     "text": "four",
+     "start": 3.461,
+     "end": 3.736
+    },
+    {
+     "text": "games.",
+     "start": 3.786,
+     "end": 4.508
+    },
+    {
+     "text": "Two",
+     "start": 4.812,
+     "end": 4.987
+    },
+    {
+     "text": "Phaser",
+     "start": 5.062,
+     "end": 5.412
+    },
+    {
+     "text": "games,",
+     "start": 5.462,
+     "end": 5.862
+    },
+    {
+     "text": "and",
+     "start": 5.937,
+     "end": 6.012
+    },
+    {
+     "text": "two",
+     "start": 6.087,
+     "end": 6.287
+    },
+    {
+     "text": "three",
+     "start": 6.362,
+     "end": 6.587
+    },
+    {
+     "text": "J",
+     "start": 6.637,
+     "end": 6.862
+    },
+    {
+     "text": "S",
+     "start": 6.862,
+     "end": 7.162
+    },
+    {
+     "text": "games,",
+     "start": 7.162,
+     "end": 7.612
+    },
+    {
+     "text": "all",
+     "start": 7.612,
+     "end": 8.237
+    },
+    {
+     "text": "built",
+     "start": 8.237,
+     "end": 8.512
+    },
+    {
+     "text": "on",
+     "start": 8.512,
+     "end": 8.737
+    },
+    {
+     "text": "the",
+     "start": 8.737,
+     "end": 8.812
+    },
+    {
+     "text": "same",
+     "start": 8.887,
+     "end": 9.137
+    },
+    {
+     "text": "Kit.",
+     "start": 9.212,
+     "end": 9.549
+    }
+   ]
+  },
+  "close": {
+   "audio": "voice/close.wav",
+   "duration": 5.852,
+   "words": [
+    {
+     "text": "Keero",
+     "start": 0.169,
+     "end": 0.494
+    },
+    {
+     "text": "writes",
+     "start": 0.544,
+     "end": 0.844
+    },
+    {
+     "text": "the",
+     "start": 0.894,
+     "end": 0.969
+    },
+    {
+     "text": "code.",
+     "start": 1.044,
+     "end": 1.792
+    },
+    {
+     "text": "Game",
+     "start": 2.124,
+     "end": 2.424
+    },
+    {
+     "text": "DNA",
+     "start": 2.499,
+     "end": 3.049
+    },
+    {
+     "text": "gives",
+     "start": 3.049,
+     "end": 3.699
+    },
+    {
+     "text": "it",
+     "start": 3.699,
+     "end": 3.774
+    },
+    {
+     "text": "the",
+     "start": 3.774,
+     "end": 3.874
+    },
+    {
+     "text": "instincts",
+     "start": 3.874,
+     "end": 4.449
+    },
+    {
+     "text": "of",
+     "start": 4.449,
+     "end": 4.574
+    },
+    {
+     "text": "a",
+     "start": 4.574,
+     "end": 4.799
+    },
+    {
+     "text": "game",
+     "start": 4.799,
+     "end": 5.049
+    },
+    {
+     "text": "studio.",
+     "start": 5.124,
+     "end": 5.852
+    }
+   ]
+  }
+ }
+}

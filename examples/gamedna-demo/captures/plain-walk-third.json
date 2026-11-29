@@ -1,0 +1,3 @@
+{ "dist": "../builds/plain-walk/dist", "query": "?dev&seed=7", "out": "plain-walk-third.mp4", "seconds": 15, "width": 1280, "height": 720,
+  "events": [{ "t": 0.4, "do": "down", "key": "KeyW" }],
+  "stateJs": "JSON.stringify(window.__game && window.__game.state)", "stateEvery": 30 }
