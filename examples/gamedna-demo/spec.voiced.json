@@ -1,0 +1,3331 @@
+{
+ "title": "GameDNA: the instincts of a game studio, for Kiro",
+ "cadence": "smooth",
+ "fade": {
+  "in": 10,
+  "out": 22
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "transition": "cut",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "LAST LIGHT · A ZOMBIE GAME BUILT BY KIRO ALONE",
+     "at": 2,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "screen",
+     "at": 2,
+     "x": 1000,
+     "y": 140,
+     "w": 820,
+     "rotate": 0.8,
+     "enterFrom": "right",
+     "url": "kiro-lastlight · Kiro alone",
+     "media": [
+      {
+       "src": "media/kiro-lastlight-wall.mp4",
+       "maxSec": 2.9
+      }
+     ],
+     "badge": {
+      "text": "LIVE",
+      "speed": "REAL BUILD"
+     },
+     "overlays": [
+      {
+       "type": "circle",
+       "at": "you",
+       "box": [
+        895,
+        465,
+        130,
+        200
+       ],
+       "pad": 18,
+       "color": "red",
+       "width": 8
+      },
+      {
+       "type": "tag",
+       "at": "you+3",
+       "x": 1080,
+       "y": 450,
+       "text": "YOU",
+       "color": "yellow",
+       "size": 64,
+       "rotate": 3
+      }
+     ],
+     "camera": [
+      {
+       "at": "start",
+       "x": 960,
+       "y": 560,
+       "zoom": 1.5
+      }
+     ]
+    },
+    {
+     "type": "terminal",
+     "at": "passed-10",
+     "x": 110,
+     "y": 160,
+     "w": 800,
+     "title": "LAST LIGHT · KIRO ALONE",
+     "size": 32,
+     "rotate": -1.2,
+     "lines": [
+      {
+       "cmd": "npx vitest --run",
+       "verdict": "45 PASSED",
+       "ok": true,
+       "at": "passed-10"
+      }
+     ]
+    },
+    {
+     "type": "paperCard",
+     "at": "laptop-2",
+     "x": 110,
+     "y": 420,
+     "w": 390,
+     "h": 270,
+     "rotate": -2,
+     "fill": "white",
+     "seed": 3,
+     "kicker": "GAMING LAPTOP · 144 HZ",
+     "title": "0.94 M",
+     "titleSize": 104,
+     "body": "jump height",
+     "bodySize": 28
+    },
+    {
+     "type": "paperCard",
+     "at": "phone-2",
+     "x": 530,
+     "y": 440,
+     "w": 390,
+     "h": 270,
+     "rotate": 1.6,
+     "seed": 6,
+     "kicker": "PHONE · 30 HZ",
+     "title": "0.86 M",
+     "titleSize": 104,
+     "body": "jump height",
+     "bodySize": 28
+    },
+    {
+     "type": "tag",
+     "at": "phone+4",
+     "x": 150,
+     "y": 770,
+     "text": "SAME BUTTON, DIFFERENT JUMP",
+     "color": "yellow",
+     "size": 44,
+     "rotate": -2
+    },
+    {
+     "type": "stamp",
+     "at": "Players",
+     "text": "PLAYERS NOTICE.",
+     "x": 1090,
+     "y": 740,
+     "size": 70,
+     "rotate": -4,
+     "color": "red"
+    },
+    {
+     "type": "stamp",
+     "at": "Tests#2",
+     "text": "TESTS DIDN'T.",
+     "x": 1330,
+     "y": 880,
+     "size": 58,
+     "rotate": 3,
+     "color": "ink"
+    }
+   ],
+   "narration": "This zombie game passed forty five tests. Yet on a gaming laptop, you jump higher than on a phone. Players notice. Tests didn't."
+  },
+  {
+   "id": "what",
+   "transition": "pushRight",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "WHAT IS GAMEDNA?",
+     "at": 4,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "headline",
+     "text": "Kiro can ==write a game.==",
+     "y": 92,
+     "size": 88,
+     "wordAt": [
+      "Keero",
+      "can",
+      "write",
+      "a",
+      "game."
+     ]
+    },
+    {
+     "type": "paperCard",
+     "at": "lacks",
+     "x": 120,
+     "y": 260,
+     "w": 820,
+     "h": 250,
+     "rotate": -1.5,
+     "seed": 4,
+     "kicker": "WHAT IT LACKS",
+     "title": "A STUDIO'S EXPERIENCE",
+     "titleSize": 58,
+     "items": [
+      {
+       "text": "A steady clock for physics",
+       "at": "steady"
+      },
+      {
+       "text": "A camera that dodges walls",
+       "at": "dodges"
+      }
+     ]
+    },
+    {
+     "type": "cutout",
+     "at": "Game-4",
+     "src": "media/helix.svg",
+     "x": 1000,
+     "y": 230,
+     "w": 130,
+     "h": 347,
+     "rotate": -7
+    },
+    {
+     "type": "tag",
+     "at": "packs",
+     "x": 1170,
+     "y": 300,
+     "text": "GAMEDNA PACKS IT",
+     "color": "yellow",
+     "size": 54,
+     "rotate": -2
+    },
+    {
+     "type": "tag",
+     "at": "into",
+     "x": 1190,
+     "y": 390,
+     "text": "INTO KIRO",
+     "color": "yellow",
+     "size": 54,
+     "rotate": 1.5
+    },
+    {
+     "type": "paperCard",
+     "at": "Twenty",
+     "x": 120,
+     "y": 630,
+     "w": 520,
+     "h": 230,
+     "rotate": -2,
+     "seed": 2,
+     "fill": "white",
+     "kicker": "KNOW-HOW",
+     "title": "25 SKILLS",
+     "titleSize": 60,
+     "body": "Read when a decision comes up",
+     "bodySize": 28
+    },
+    {
+     "type": "paperCard",
+     "at": "twenty#2",
+     "x": 700,
+     "y": 630,
+     "w": 520,
+     "h": 230,
+     "rotate": 1.5,
+     "seed": 5,
+     "fill": "white",
+     "kicker": "TESTED CODE",
+     "title": "24 BUILDING BLOCKS",
+     "titleSize": 60,
+     "body": "Kit modules, all covered by tests",
+     "bodySize": 28
+    },
+    {
+     "type": "paperCard",
+     "at": "director",
+     "x": 1280,
+     "y": 630,
+     "w": 520,
+     "h": 230,
+     "rotate": -1,
+     "seed": 8,
+     "fill": "yellow",
+     "kicker": "PLANNING",
+     "title": "1 DIRECTOR",
+     "titleSize": 60,
+     "body": "Plans the work and calls the specialists",
+     "bodySize": 28
+    },
+    {
+     "type": "stamp",
+     "at": "still",
+     "text": "KIRO STILL WRITES EVERY LINE",
+     "x": 1170,
+     "y": 490,
+     "size": 46,
+     "rotate": -3,
+     "color": "red"
+    }
+   ],
+   "narration": "Keero can write a game. What it lacks is a studio's experience: a steady clock for physics, a camera that dodges walls. Game DNA packs that experience into Keero. Twenty five skills it reads when a decision comes up, twenty four tested building blocks, and a director that plans the work. Keero still writes every line."
+  },
+  {
+   "id": "test",
+   "transition": "pushBottom",
+   "source": "Briefs: game-dna/evaluations/real-world/BRIEFS.md · checks: TESTS.md",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "THE TEST · TWO REQUESTS · ONE RUN EACH · NO RETRIES",
+     "at": 4,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "paperCard",
+     "at": "zombie-6",
+     "x": 110,
+     "y": 100,
+     "w": 840,
+     "h": 270,
+     "rotate": -1.4,
+     "fill": "white",
+     "seed": 9,
+     "kicker": "REQUEST 1 · LAST LIGHT",
+     "bodySize": 28,
+     "body": "\"Build a small 3D zombie survival game… You play a person in third person, walking through a little village at dusk… Our players use everything from phones to gaming laptops with 144 Hz screens.\""
+    },
+    {
+     "type": "paperCard",
+     "at": "racer-6",
+     "x": 980,
+     "y": 120,
+     "w": 840,
+     "h": 270,
+     "rotate": 1.2,
+     "fill": "white",
+     "seed": 12,
+     "kicker": "REQUEST 2 · APEX SPRINT",
+     "bodySize": 28,
+     "body": "\"Build a small 3D arcade racing game… Many of our players are on phones, others on gaming laptops with 144 Hz screens, and some use a controller.\""
+    },
+    {
+     "type": "screen",
+     "at": "own",
+     "x": 110,
+     "y": 430,
+     "w": 410,
+     "rotate": -1.2,
+     "enterFrom": "bottom",
+     "url": "kiro-lastlight · Kiro alone",
+     "media": [
+      {
+       "src": "media/kiro-lastlight-wall.mp4",
+       "maxSec": 2.9
+      }
+     ]
+    },
+    {
+     "type": "screen",
+     "at": "Game",
+     "x": 540,
+     "y": 430,
+     "w": 410,
+     "rotate": 1.0,
+     "enterFrom": "bottom",
+     "url": "dna-lastlight · Kiro + GameDNA",
+     "media": [
+      {
+       "src": "media/dna-lastlight-walk.mp4",
+       "maxSec": 4.9
+      }
+     ]
+    },
+    {
+     "type": "screen",
+     "at": "own+4",
+     "x": 980,
+     "y": 430,
+     "w": 410,
+     "rotate": -0.8,
+     "enterFrom": "bottom",
+     "url": "kiro-apex · Kiro alone",
+     "media": [
+      {
+       "src": "media/kiro-apex-drive.mp4",
+       "maxSec": 4.9
+      }
+     ]
+    },
+    {
+     "type": "screen",
+     "at": "Game+4",
+     "x": 1410,
+     "y": 430,
+     "w": 410,
+     "rotate": 1.2,
+     "enterFrom": "bottom",
+     "url": "dna-apex · Kiro + GameDNA",
+     "media": [
+      {
+       "src": "media/dna-apex-drive.mp4",
+       "maxSec": 4.9
+      }
+     ]
+    },
+    {
+     "type": "tag",
+     "at": "built",
+     "x": 120,
+     "y": 735,
+     "text": "EACH REQUEST, BUILT TWICE",
+     "color": "white",
+     "size": 40,
+     "rotate": -2
+    },
+    {
+     "type": "countUp",
+     "at": "twelve",
+     "x": 1560,
+     "y": 730,
+     "to": 12,
+     "size": 190,
+     "frames": 12,
+     "label": "PLAYER CHECKS",
+     "align": "center"
+    },
+    {
+     "type": "stamp",
+     "at": "written",
+     "text": "WRITTEN BEFORE EITHER BUILD EXISTED",
+     "x": 120,
+     "y": 860,
+     "size": 50,
+     "rotate": -3,
+     "color": "red"
+    }
+   ],
+   "narration": "We tested it on two requests a real person might type: a zombie survival game, and a racer for phones, laptops and controllers. Keero built each one twice, on its own and with Game DNA. Then came twelve player checks, written before either build existed."
+  },
+  {
+   "id": "clock",
+   "transition": "pushRight",
+   "source": "LL-1 · results/kiro-lastlight.json and results/dna-lastlight.json · same input, Space held for 1/6 s",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "CHECK 1 · THE SAME JUMP ON EVERY SCREEN",
+     "at": 4,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "headline",
+     "text": "One jump, ==three screens.==",
+     "y": 92,
+     "size": 84,
+     "wordAt": [
+      "Check",
+      "jump,",
+      "three",
+      "screens."
+     ]
+    },
+    {
+     "type": "barChart",
+     "x": 120,
+     "w": 1080,
+     "baselineY": 960,
+     "maxHeight": 430,
+     "bars": [
+      {
+       "label": "",
+       "value": 0.86,
+       "color": "ink",
+       "at": "eight"
+      },
+      {
+       "label": "",
+       "value": 0.91,
+       "color": "ink",
+       "at": "phone"
+      },
+      {
+       "label": "",
+       "value": 0.94,
+       "color": "ink",
+       "at": "nine"
+      },
+      {
+       "label": "",
+       "value": 0.52,
+       "color": "red",
+       "at": "Point#3"
+      },
+      {
+       "label": "",
+       "value": 0.52,
+       "color": "red",
+       "at": "Point#3+5"
+      },
+      {
+       "label": "",
+       "value": 0.52,
+       "color": "red",
+       "at": "Point#3+10"
+      }
+     ]
+    },
+    {
+     "type": "label",
+     "at": "eight+6",
+     "x": 210,
+     "y": 509,
+     "text": "0.86 M",
+     "size": 40,
+     "font": "number",
+     "align": "center",
+     "color": "ink"
+    },
+    {
+     "type": "label",
+     "at": "phone+6",
+     "x": 390,
+     "y": 486,
+     "text": "0.91 M",
+     "size": 40,
+     "font": "number",
+     "align": "center",
+     "color": "ink"
+    },
+    {
+     "type": "label",
+     "at": "nine+6",
+     "x": 570,
+     "y": 472,
+     "text": "0.94 M",
+     "size": 40,
+     "font": "number",
+     "align": "center",
+     "color": "ink"
+    },
+    {
+     "type": "label",
+     "at": "Point#3+6",
+     "x": 750,
+     "y": 664,
+     "text": "0.52 M",
+     "size": 40,
+     "font": "number",
+     "align": "center",
+     "color": "red"
+    },
+    {
+     "type": "label",
+     "at": "Point#3+11",
+     "x": 930,
+     "y": 664,
+     "text": "0.52 M",
+     "size": 40,
+     "font": "number",
+     "align": "center",
+     "color": "red"
+    },
+    {
+     "type": "label",
+     "at": "Point#3+16",
+     "x": 1110,
+     "y": 664,
+     "text": "0.52 M",
+     "size": 40,
+     "font": "number",
+     "align": "center",
+     "color": "red"
+    },
+    {
+     "type": "label",
+     "at": "eight+4",
+     "x": 210,
+     "y": 974,
+     "text": "30 HZ",
+     "size": 32,
+     "font": "number",
+     "align": "center",
+     "color": "ink"
+    },
+    {
+     "type": "label",
+     "at": "phone+4",
+     "x": 390,
+     "y": 974,
+     "text": "60 HZ",
+     "size": 32,
+     "font": "number",
+     "align": "center",
+     "color": "ink"
+    },
+    {
+     "type": "label",
+     "at": "nine+4",
+     "x": 570,
+     "y": 974,
+     "text": "144 HZ",
+     "size": 32,
+     "font": "number",
+     "align": "center",
+     "color": "ink"
+    },
+    {
+     "type": "label",
+     "at": "Point#3+4",
+     "x": 750,
+     "y": 974,
+     "text": "30 HZ",
+     "size": 32,
+     "font": "number",
+     "align": "center",
+     "color": "red"
+    },
+    {
+     "type": "label",
+     "at": "Point#3+9",
+     "x": 930,
+     "y": 974,
+     "text": "60 HZ",
+     "size": 32,
+     "font": "number",
+     "align": "center",
+     "color": "red"
+    },
+    {
+     "type": "label",
+     "at": "Point#3+14",
+     "x": 1110,
+     "y": 974,
+     "text": "144 HZ",
+     "size": 32,
+     "font": "number",
+     "align": "center",
+     "color": "red"
+    },
+    {
+     "type": "tag",
+     "at": "Keero",
+     "x": 150,
+     "y": 380,
+     "text": "KIRO ALONE",
+     "color": "white",
+     "size": 40,
+     "rotate": -2
+    },
+    {
+     "type": "tag",
+     "at": "Game",
+     "x": 690,
+     "y": 600,
+     "text": "KIRO + GAMEDNA",
+     "color": "yellow",
+     "size": 36,
+     "rotate": 2,
+     "font": "typewriter"
+    },
+    {
+     "type": "tag",
+     "at": "tied",
+     "x": 1290,
+     "y": 300,
+     "text": "TIED TO THE FRAME RATE",
+     "color": "white",
+     "size": 40,
+     "rotate": -2
+    },
+    {
+     "type": "tag",
+     "at": "laptop",
+     "x": 1330,
+     "y": 400,
+     "text": "8.5% APART",
+     "color": "red",
+     "size": 76,
+     "rotate": 2
+    },
+    {
+     "type": "stamp",
+     "at": "fixed",
+     "text": "FIXED 60-TICK CLOCK",
+     "x": 1290,
+     "y": 620,
+     "size": 54,
+     "rotate": -3,
+     "color": "ink"
+    },
+    {
+     "type": "tag",
+     "at": "every",
+     "x": 1300,
+     "y": 780,
+     "text": "0% APART · EVERY SCREEN",
+     "color": "yellow",
+     "size": 44,
+     "rotate": 1.5
+    }
+   ],
+   "narration": "Check one: jump, on three screens. On its own, Keero tied the jump to the frame rate. Point eight six metres on a thirty hertz phone, point nine four on a gaming laptop. The Game DNA build runs on a fixed sixty tick clock. Point five two metres, on every screen."
+  },
+  {
+   "id": "camera",
+   "transition": "pushBottom",
+   "source": "LL-2 · 3 walls, 540 frames per build · deepest point past the wall surface: 4.59 m vs 0.1 m",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "CHECK 2 · THE CAMERA STAYS OUT OF WALLS",
+     "at": 4,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "screen",
+     "at": 2,
+     "x": 80,
+     "y": 130,
+     "w": 840,
+     "rotate": -0.6,
+     "enterFrom": "left",
+     "url": "kiro-lastlight · Kiro alone",
+     "media": [
+      {
+       "src": "media/kiro-lastlight-wall.mp4",
+       "timeMap": [
+        {
+         "at": "start",
+         "t": 0.2
+        },
+        {
+         "at": "back",
+         "t": 0.7
+        },
+        {
+         "at": "house.+14",
+         "t": 2.4
+        }
+       ],
+       "maxSec": 2.9
+      }
+     ],
+     "badge": {
+      "text": "LIVE",
+      "speed": "REAL BUILD"
+     },
+     "overlays": [
+      {
+       "type": "tag",
+       "at": "camera",
+       "x": 420,
+       "y": 780,
+       "text": "THE CAMERA IS INSIDE A HOUSE",
+       "color": "red",
+       "size": 72,
+       "rotate": -2
+      }
+     ]
+    },
+    {
+     "type": "screen",
+     "at": "Game-4",
+     "x": 1000,
+     "y": 130,
+     "w": 840,
+     "rotate": 0.5,
+     "enterFrom": "right",
+     "url": "dna-lastlight · Kiro + GameDNA",
+     "media": [
+      {
+       "src": "media/dna-lastlight-wall.mp4",
+       "timeMap": [
+        {
+         "at": "Game-4",
+         "t": 0.7
+        },
+        {
+         "at": "stops+12",
+         "t": 2.4
+        }
+       ],
+       "maxSec": 2.9
+      }
+     ],
+     "badge": {
+      "text": "LIVE",
+      "speed": "REAL BUILD"
+     },
+     "overlays": [
+      {
+       "type": "tag",
+       "at": "surface",
+       "x": 700,
+       "y": 800,
+       "text": "STOPS AT THE WALL",
+       "color": "yellow",
+       "size": 72,
+       "rotate": 2
+      }
+     ]
+    },
+    {
+     "type": "cutout",
+     "at": "went",
+     "src": "media/wall-kiro.png",
+     "x": 70,
+     "y": 700,
+     "w": 860,
+     "h": 300,
+     "rotate": -0.4
+    },
+    {
+     "type": "cutout",
+     "at": "stops",
+     "src": "media/wall-dna.png",
+     "x": 990,
+     "y": 700,
+     "w": 860,
+     "h": 300,
+     "rotate": 0.4
+    },
+    {
+     "type": "tag",
+     "at": "dips",
+     "x": 1130,
+     "y": 940,
+     "text": "DIPS 0.10 M",
+     "color": "red",
+     "size": 40,
+     "rotate": -2
+    },
+    {
+     "type": "stamp",
+     "at": "fails",
+     "exitAt": "But",
+     "text": "STRICT CHECK: BOTH FAIL",
+     "x": 640,
+     "y": 560,
+     "size": 58,
+     "rotate": -4,
+     "color": "red"
+    },
+    {
+     "type": "tag",
+     "at": "ten#2",
+     "x": 650,
+     "y": 560,
+     "text": "10 CM VS 4.59 M",
+     "color": "yellow",
+     "size": 84,
+     "rotate": 2
+    }
+   ],
+   "narration": "Check two: back up against a house. Keero's camera went four and a half metres through the wall. The Game DNA camera stops at the surface. It still dips ten centimetres in, so our strict check fails both builds. But that's ten centimetres, against four and a half metres."
+  },
+  {
+   "id": "tie",
+   "transition": "pushRight",
+   "source": "LL-3 to LL-7 and AS-1 to AS-5 · Kiro alone / Kiro + GameDNA",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "THE OTHER TEN CHECKS",
+     "at": 4,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "headline",
+     "text": "Ten more checks. ==Both passed.==",
+     "y": 92,
+     "size": 80,
+     "wordAt": [
+      "other",
+      "ten",
+      "checks?",
+      "Both",
+      "passed:"
+     ]
+    },
+    {
+     "type": "paperCard",
+     "at": "Both",
+     "x": 110,
+     "y": 270,
+     "w": 1080,
+     "h": 480,
+     "rotate": -1,
+     "fill": "white",
+     "seed": 21,
+     "kicker": "KIRO ALONE · KIRO + GAMEDNA",
+     "items": [
+      {
+       "text": "The zombie finds its way around a house",
+       "value": "PASS · PASS",
+       "at": "pathfinding"
+      },
+      {
+       "text": "Phone touch buttons, both games",
+       "value": "PASS · PASS",
+       "at": "phone"
+      },
+      {
+       "text": "Game controller, both games",
+       "value": "PASS · PASS",
+       "at": "controllers"
+      },
+      {
+       "text": "No memory build-up over 10 restarts, both games",
+       "value": "PASS · PASS",
+       "at": "memory"
+      },
+      {
+       "text": "Life-size player and car",
+       "value": "PASS · PASS",
+       "at": "life"
+      },
+      {
+       "text": "Racer speed is the same on every screen",
+       "value": "PASS · PASS",
+       "at": "models+6"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "at": "good",
+     "text": "KIRO ALONE IS GOOD",
+     "x": 1250,
+     "y": 360,
+     "size": 58,
+     "rotate": -5,
+     "color": "ink"
+    },
+    {
+     "type": "tag",
+     "at": "adds",
+     "x": 1270,
+     "y": 590,
+     "text": "GAMEDNA ADDS",
+     "color": "yellow",
+     "size": 58,
+     "rotate": -1.5
+    },
+    {
+     "type": "tag",
+     "at": "studio",
+     "x": 1270,
+     "y": 690,
+     "text": "WHAT A STUDIO KNOWS",
+     "color": "yellow",
+     "size": 58,
+     "rotate": 1.5
+    }
+   ],
+   "narration": "The other ten checks? Both builds passed: pathfinding, phone buttons, controllers, memory, life size models. Keero on its own is good. Game DNA adds what a studio knows."
+  },
+  {
+   "id": "code",
+   "transition": "pushBottom",
+   "source": "builds.json · non-test TypeScript lines outside src/kit (wc -l) · tests: vitest count",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "APEX SPRINT · LINES OF GAME CODE EACH BUILD WROTE ITSELF",
+     "at": 4,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "headline",
+     "text": "It also ==saves code.==",
+     "y": 92,
+     "size": 88,
+     "wordAt": [
+      "It",
+      "also",
+      "saves",
+      "code."
+     ]
+    },
+    {
+     "type": "barChart",
+     "x": 140,
+     "w": 640,
+     "baselineY": 960,
+     "maxHeight": 500,
+     "bars": [
+      {
+       "label": "KIRO ALONE",
+       "value": 3774,
+       "color": "ink",
+       "at": "racer"
+      },
+      {
+       "label": "KIRO WITH GAMEDNA",
+       "value": 2341,
+       "color": "red",
+       "at": "thirty"
+      }
+     ]
+    },
+    {
+     "type": "label",
+     "at": "racer+6",
+     "x": 300,
+     "y": 402,
+     "text": "3,774",
+     "size": 46,
+     "font": "number",
+     "align": "center",
+     "color": "ink"
+    },
+    {
+     "type": "label",
+     "at": "thirty+6",
+     "x": 620,
+     "y": 592,
+     "text": "2,341",
+     "size": 46,
+     "font": "number",
+     "align": "center",
+     "color": "red"
+    },
+    {
+     "type": "tag",
+     "at": "percent",
+     "x": 760,
+     "y": 330,
+     "text": "38% LESS",
+     "color": "red",
+     "size": 84,
+     "rotate": -3
+    },
+    {
+     "type": "countUp",
+     "at": "seventeen",
+     "x": 1460,
+     "y": 250,
+     "to": 17,
+     "size": 200,
+     "frames": 14,
+     "label": "TESTED KIT MODULES",
+     "align": "center"
+    },
+    {
+     "type": "paperCard",
+     "at": "zombie",
+     "x": 1110,
+     "y": 640,
+     "w": 700,
+     "h": 210,
+     "rotate": 1.5,
+     "seed": 14,
+     "kicker": "LAST LIGHT · TESTS SHIPPED",
+     "items": [
+      {
+       "text": "Kiro alone",
+       "value": "45",
+       "at": "zombie"
+      },
+      {
+       "text": "Kiro + GameDNA",
+       "value": "95",
+       "valueColor": "red",
+       "at": "twice"
+      }
+     ]
+    }
+   ],
+   "narration": "It also saves code. The Game DNA racer needed thirty eight percent less of its own, because seventeen tested Kit modules do the heavy lifting. And the zombie game shipped with twice the tests."
+  },
+  {
+   "id": "kiro",
+   "transition": "pushRight",
+   "source": "game-dna/.kiro (specs, steering, hooks) · integration/kiro/agents · evaluations/real-world/builds",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "HOW KIRO BUILT GAMEDNA · ALL OF .KIRO/ IS IN THE REPO",
+     "at": 4,
+     "y": 44,
+     "size": 24
+    },
+    {
+     "type": "headline",
+     "text": "Built with ==Kiro itself.==",
+     "y": 96,
+     "size": 96,
+     "wordAt": [
+      "built",
+      "with",
+      "Keero",
+      "itself."
+     ]
+    },
+    {
+     "type": "paperCard",
+     "at": "specs",
+     "x": 110,
+     "y": 330,
+     "w": 400,
+     "h": 280,
+     "rotate": -2.5,
+     "seed": 2,
+     "fill": "white",
+     "kicker": ".KIRO/SPECS",
+     "title": "2 SPECS",
+     "titleSize": 54,
+     "body": "gamedna-mvp and gamedna-2, with 46 tasks checked off",
+     "bodySize": 27
+    },
+    {
+     "type": "paperCard",
+     "at": "Steering",
+     "x": 545,
+     "y": 330,
+     "w": 400,
+     "h": 280,
+     "rotate": 1.5,
+     "seed": 5,
+     "fill": "white",
+     "kicker": ".KIRO/STEERING",
+     "title": "5 STEERING FILES",
+     "titleSize": 54,
+     "body": "Product, structure, tech, docs style, clean slate",
+     "bodySize": 27
+    },
+    {
+     "type": "paperCard",
+     "at": "Hooks",
+     "x": 980,
+     "y": 330,
+     "w": 400,
+     "h": 280,
+     "rotate": -1.5,
+     "seed": 8,
+     "fill": "yellow",
+     "kicker": ".KIRO/HOOKS",
+     "title": "2 HOOKS",
+     "titleSize": 54,
+     "body": "Rerun the regression suite after every task; check docs rules on save",
+     "bodySize": 27
+    },
+    {
+     "type": "paperCard",
+     "at": "agents",
+     "x": 1415,
+     "y": 330,
+     "w": 400,
+     "h": 280,
+     "rotate": 2.5,
+     "seed": 13,
+     "fill": "white",
+     "kicker": "INTEGRATION/KIRO/AGENTS",
+     "title": "10 AGENTS",
+     "titleSize": 54,
+     "body": "A director and nine specialists split the work",
+     "bodySize": 27
+    },
+    {
+     "type": "stamp",
+     "at": "sub-agents",
+     "text": "KIRO SUB-AGENTS BUILT ALL 4 BENCHMARK GAMES",
+     "x": 300,
+     "y": 720,
+     "size": 54,
+     "rotate": -2.5,
+     "color": "red"
+    },
+    {
+     "type": "tag",
+     "at": "games",
+     "x": 760,
+     "y": 850,
+     "text": "ONE RUN EACH · NO RETRIES",
+     "color": "white",
+     "size": 40,
+     "rotate": 1.5
+    }
+   ],
+   "narration": "We built Game DNA with Keero itself. Two specs planned it, with forty six tasks checked off. Steering files hold the rules. Hooks rerun the regression suite after every task. Ten custom agents split the work. And Keero sub-agents built all four benchmark games."
+  },
+  {
+   "id": "try",
+   "transition": "pushBottom",
+   "elements": [
+    {
+     "type": "typewriter",
+     "text": "TRY IT · BALA2006.GITHUB.IO/GAME-DNA",
+     "at": 4,
+     "y": 44,
+     "size": 24,
+     "x": 1270
+    },
+    {
+     "type": "screen",
+     "at": 2,
+     "x": 70,
+     "y": 100,
+     "w": 1160,
+     "rotate": -0.5,
+     "enterFrom": "bottom",
+     "url": "bala2006.github.io/game-dna/lab.html",
+     "media": [
+      {
+       "src": "media/site-lab-full.png",
+       "scroll": [
+        {
+         "at": "lab",
+         "y": 0
+        },
+        {
+         "at": "checks",
+         "y": 0
+        },
+        {
+         "at": "browser.",
+         "y": 1060
+        }
+       ]
+      }
+     ],
+     "overlays": [
+      {
+       "type": "cursor",
+       "exitAt": "checks+6",
+       "path": [
+        {
+         "at": "lab",
+         "x": 1100,
+         "y": 420
+        },
+        {
+         "at": "runs",
+         "x": 780,
+         "y": 682,
+         "click": true
+        }
+       ]
+      }
+     ],
+     "camera": [
+      {
+       "at": "start",
+       "x": 960,
+       "y": 540,
+       "zoom": 1.42
+      }
+     ]
+    },
+    {
+     "type": "tag",
+     "at": "right",
+     "x": 100,
+     "y": 830,
+     "text": "10 OF 12 CHECKS RUN LIVE · PHONE CHECKS SHOW RECORDED RESULTS",
+     "color": "white",
+     "size": 28,
+     "rotate": -1,
+     "font": "typewriter"
+    },
+    {
+     "type": "polaroid",
+     "at": "play",
+     "src": "media/gravity-shift.png",
+     "x": 1270,
+     "y": 110,
+     "w": 290,
+     "rotate": -3,
+     "caption": "Gravity Shift"
+    },
+    {
+     "type": "polaroid",
+     "at": "four",
+     "src": "media/neon-survivor.png",
+     "x": 1580,
+     "y": 150,
+     "w": 290,
+     "rotate": 2.5,
+     "caption": "Neon Survivor"
+    },
+    {
+     "type": "polaroid",
+     "at": "demo",
+     "src": "media/shipped-racer.png",
+     "x": 1270,
+     "y": 420,
+     "w": 290,
+     "rotate": 2,
+     "caption": "Ridgeline Racer"
+    },
+    {
+     "type": "polaroid",
+     "at": "games,",
+     "src": "media/shipped-walk.jpg",
+     "x": 1580,
+     "y": 460,
+     "w": 290,
+     "rotate": -2.5,
+     "caption": "Trail Walk"
+    },
+    {
+     "type": "tag",
+     "at": "Kit",
+     "x": 1330,
+     "y": 790,
+     "text": "ALL ON ONE KIT",
+     "color": "yellow",
+     "size": 50,
+     "rotate": -2
+    },
+    {
+     "type": "stamp",
+     "at": "Skeleton",
+     "text": "SKELETON CREW",
+     "x": 1180,
+     "y": 900,
+     "size": 66,
+     "rotate": -4,
+     "color": "red"
+    }
+   ],
+   "narration": "Don't take our word for it. The lab on our website runs the same checks on both builds, right in your browser. Then play four demo games, all built on one Kit. That's our Skeleton Crew entry."
+  },
+  {
+   "id": "close",
+   "transition": "pushBottom",
+   "background": "black",
+   "minDuration": 210,
+   "elements": [
+    {
+     "type": "headline",
+     "text": "Kiro writes the code. / GameDNA gives it / ==the instincts of a game studio.==",
+     "align": "left",
+     "x": 150,
+     "y": 240,
+     "size": 92,
+     "lineHeight": 1.2,
+     "color": "onBlack",
+     "wordAt": [
+      "Keero",
+      "writes",
+      "the",
+      "code.",
+      "Game",
+      "gives",
+      "it",
+      "the#2",
+      "instincts",
+      "of",
+      "a",
+      "game#2",
+      "studio."
+     ]
+    },
+    {
+     "type": "typewriter",
+     "text": "BALA2006.GITHUB.IO/GAME-DNA · MIT · KIROWEEN 2026",
+     "at": "Game",
+     "x": 156,
+     "y": 800,
+     "size": 28,
+     "color": "onBlack"
+    }
+   ],
+   "narration": "Keero writes the code. Game DNA gives it the instincts of a game studio."
+  }
+ ],
+ "voiceover": {
+  "hook": {
+   "audio": "voice/hook.wav",
+   "duration": 8.37,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "text": "zombie",
+     "start": 0.3,
+     "end": 0.66
+    },
+    {
+     "text": "game",
+     "start": 0.66,
+     "end": 0.92
+    },
+    {
+     "text": "passed",
+     "start": 0.92,
+     "end": 1.28
+    },
+    {
+     "text": "forty",
+     "start": 1.28,
+     "end": 1.54
+    },
+    {
+     "text": "five",
+     "start": 1.54,
+     "end": 1.8
+    },
+    {
+     "text": "tests.",
+     "start": 1.8,
+     "end": 2.44
+    },
+    {
+     "text": "Yet",
+     "start": 2.78,
+     "end": 3.04
+    },
+    {
+     "text": "on",
+     "start": 3.04,
+     "end": 3.14
+    },
+    {
+     "text": "a",
+     "start": 3.14,
+     "end": 3.26
+    },
+    {
+     "text": "gaming",
+     "start": 3.26,
+     "end": 3.5
+    },
+    {
+     "text": "laptop,",
+     "start": 3.5,
+     "end": 4.06
+    },
+    {
+     "text": "you",
+     "start": 4.06,
+     "end": 4.34
+    },
+    {
+     "text": "jump",
+     "start": 4.34,
+     "end": 4.6
+    },
+    {
+     "text": "higher",
+     "start": 4.6,
+     "end": 4.94
+    },
+    {
+     "text": "than",
+     "start": 4.94,
+     "end": 5.16
+    },
+    {
+     "text": "on",
+     "start": 5.16,
+     "end": 5.3
+    },
+    {
+     "text": "a",
+     "start": 5.3,
+     "end": 5.42
+    },
+    {
+     "text": "phone.",
+     "start": 5.42,
+     "end": 5.72
+    },
+    {
+     "text": "Players",
+     "start": 6.18,
+     "end": 6.46
+    },
+    {
+     "text": "notice.",
+     "start": 6.46,
+     "end": 6.86
+    },
+    {
+     "text": "Tests",
+     "start": 7.38,
+     "end": 7.58
+    },
+    {
+     "text": "didn't.",
+     "start": 7.58,
+     "end": 8.06
+    }
+   ]
+  },
+  "what": {
+   "audio": "voice/what.wav",
+   "duration": 21.0,
+   "words": [
+    {
+     "text": "Keero",
+     "start": 0.05,
+     "end": 0.3
+    },
+    {
+     "text": "can",
+     "start": 0.3,
+     "end": 0.52
+    },
+    {
+     "text": "write",
+     "start": 0.52,
+     "end": 0.74
+    },
+    {
+     "text": "a",
+     "start": 0.74,
+     "end": 0.88
+    },
+    {
+     "text": "game.",
+     "start": 0.88,
+     "end": 1.2
+    },
+    {
+     "text": "What",
+     "start": 1.7,
+     "end": 1.78
+    },
+    {
+     "text": "it",
+     "start": 1.78,
+     "end": 1.9
+    },
+    {
+     "text": "lacks",
+     "start": 1.9,
+     "end": 2.16
+    },
+    {
+     "text": "is",
+     "start": 2.16,
+     "end": 2.42
+    },
+    {
+     "text": "a",
+     "start": 2.42,
+     "end": 2.56
+    },
+    {
+     "text": "studio's",
+     "start": 2.56,
+     "end": 3.08
+    },
+    {
+     "text": "experience:",
+     "start": 3.08,
+     "end": 3.66
+    },
+    {
+     "text": "a",
+     "start": 4.12,
+     "end": 4.26
+    },
+    {
+     "text": "steady",
+     "start": 4.26,
+     "end": 4.54
+    },
+    {
+     "text": "clock",
+     "start": 4.54,
+     "end": 4.84
+    },
+    {
+     "text": "for",
+     "start": 4.84,
+     "end": 5.06
+    },
+    {
+     "text": "physics,",
+     "start": 5.06,
+     "end": 5.38
+    },
+    {
+     "text": "a",
+     "start": 5.72,
+     "end": 5.86
+    },
+    {
+     "text": "camera",
+     "start": 5.86,
+     "end": 6.18
+    },
+    {
+     "text": "that",
+     "start": 6.18,
+     "end": 6.48
+    },
+    {
+     "text": "dodges",
+     "start": 6.48,
+     "end": 6.92
+    },
+    {
+     "text": "walls.",
+     "start": 6.92,
+     "end": 7.3
+    },
+    {
+     "text": "Game",
+     "start": 8.18,
+     "end": 8.34
+    },
+    {
+     "text": "DNA",
+     "start": 8.34,
+     "end": 8.88
+    },
+    {
+     "text": "packs",
+     "start": 8.88,
+     "end": 9.2
+    },
+    {
+     "text": "that",
+     "start": 9.2,
+     "end": 9.5
+    },
+    {
+     "text": "experience",
+     "start": 9.5,
+     "end": 10.04
+    },
+    {
+     "text": "into",
+     "start": 10.04,
+     "end": 10.4
+    },
+    {
+     "text": "Keero.",
+     "start": 10.4,
+     "end": 10.88
+    },
+    {
+     "text": "Twenty",
+     "start": 10.88,
+     "end": 11.36
+    },
+    {
+     "text": "five",
+     "start": 11.36,
+     "end": 11.84
+    },
+    {
+     "text": "skills",
+     "start": 11.84,
+     "end": 12.26
+    },
+    {
+     "text": "it",
+     "start": 12.26,
+     "end": 12.5
+    },
+    {
+     "text": "reads",
+     "start": 12.5,
+     "end": 12.9
+    },
+    {
+     "text": "when",
+     "start": 12.9,
+     "end": 13.12
+    },
+    {
+     "text": "a",
+     "start": 13.12,
+     "end": 13.24
+    },
+    {
+     "text": "decision",
+     "start": 13.24,
+     "end": 13.54
+    },
+    {
+     "text": "comes",
+     "start": 13.54,
+     "end": 13.92
+    },
+    {
+     "text": "up,",
+     "start": 13.92,
+     "end": 14.2
+    },
+    {
+     "text": "twenty",
+     "start": 14.2,
+     "end": 14.62
+    },
+    {
+     "text": "four",
+     "start": 14.62,
+     "end": 15.04
+    },
+    {
+     "text": "tested",
+     "start": 15.04,
+     "end": 15.52
+    },
+    {
+     "text": "building",
+     "start": 15.52,
+     "end": 15.92
+    },
+    {
+     "text": "blocks,",
+     "start": 15.92,
+     "end": 16.32
+    },
+    {
+     "text": "and",
+     "start": 16.68,
+     "end": 16.82
+    },
+    {
+     "text": "a",
+     "start": 16.82,
+     "end": 16.92
+    },
+    {
+     "text": "director",
+     "start": 16.92,
+     "end": 17.26
+    },
+    {
+     "text": "that",
+     "start": 17.26,
+     "end": 17.58
+    },
+    {
+     "text": "plans",
+     "start": 17.58,
+     "end": 17.98
+    },
+    {
+     "text": "the",
+     "start": 17.98,
+     "end": 18.22
+    },
+    {
+     "text": "work.",
+     "start": 18.22,
+     "end": 18.5
+    },
+    {
+     "text": "Keero",
+     "start": 18.5,
+     "end": 19.36
+    },
+    {
+     "text": "still",
+     "start": 19.36,
+     "end": 19.68
+    },
+    {
+     "text": "writes",
+     "start": 19.68,
+     "end": 20.02
+    },
+    {
+     "text": "every",
+     "start": 20.02,
+     "end": 20.36
+    },
+    {
+     "text": "line.",
+     "start": 20.36,
+     "end": 20.66
+    }
+   ]
+  },
+  "test": {
+   "audio": "voice/test.wav",
+   "duration": 17.147,
+   "words": [
+    {
+     "text": "We",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "tested",
+     "start": 0.16,
+     "end": 0.44
+    },
+    {
+     "text": "it",
+     "start": 0.44,
+     "end": 0.62
+    },
+    {
+     "text": "on",
+     "start": 0.62,
+     "end": 0.78
+    },
+    {
+     "text": "two",
+     "start": 0.78,
+     "end": 1.04
+    },
+    {
+     "text": "requests",
+     "start": 1.04,
+     "end": 1.5
+    },
+    {
+     "text": "a",
+     "start": 1.5,
+     "end": 1.72
+    },
+    {
+     "text": "real",
+     "start": 1.72,
+     "end": 1.98
+    },
+    {
+     "text": "person",
+     "start": 1.98,
+     "end": 2.42
+    },
+    {
+     "text": "might",
+     "start": 2.42,
+     "end": 2.66
+    },
+    {
+     "text": "type:",
+     "start": 2.66,
+     "end": 3.08
+    },
+    {
+     "text": "a",
+     "start": 3.42,
+     "end": 3.66
+    },
+    {
+     "text": "zombie",
+     "start": 3.66,
+     "end": 4.02
+    },
+    {
+     "text": "survival",
+     "start": 4.02,
+     "end": 4.54
+    },
+    {
+     "text": "game,",
+     "start": 4.54,
+     "end": 4.88
+    },
+    {
+     "text": "and",
+     "start": 4.88,
+     "end": 5.24
+    },
+    {
+     "text": "a",
+     "start": 5.24,
+     "end": 5.36
+    },
+    {
+     "text": "racer",
+     "start": 5.36,
+     "end": 5.62
+    },
+    {
+     "text": "for",
+     "start": 5.62,
+     "end": 5.92
+    },
+    {
+     "text": "phones,",
+     "start": 5.92,
+     "end": 6.44
+    },
+    {
+     "text": "laptops",
+     "start": 6.82,
+     "end": 7.12
+    },
+    {
+     "text": "and",
+     "start": 7.12,
+     "end": 7.46
+    },
+    {
+     "text": "controllers.",
+     "start": 7.46,
+     "end": 7.98
+    },
+    {
+     "text": "Keero",
+     "start": 7.98,
+     "end": 8.98
+    },
+    {
+     "text": "built",
+     "start": 8.98,
+     "end": 9.26
+    },
+    {
+     "text": "each",
+     "start": 9.26,
+     "end": 9.54
+    },
+    {
+     "text": "one",
+     "start": 9.54,
+     "end": 9.8
+    },
+    {
+     "text": "twice,",
+     "start": 9.8,
+     "end": 10.14
+    },
+    {
+     "text": "on",
+     "start": 10.14,
+     "end": 10.68
+    },
+    {
+     "text": "its",
+     "start": 10.68,
+     "end": 10.8
+    },
+    {
+     "text": "own",
+     "start": 10.8,
+     "end": 11.18
+    },
+    {
+     "text": "and",
+     "start": 11.18,
+     "end": 11.42
+    },
+    {
+     "text": "with",
+     "start": 11.42,
+     "end": 11.56
+    },
+    {
+     "text": "Game",
+     "start": 11.56,
+     "end": 11.86
+    },
+    {
+     "text": "DNA.",
+     "start": 11.86,
+     "end": 13.14
+    },
+    {
+     "text": "Then",
+     "start": 13.14,
+     "end": 13.38
+    },
+    {
+     "text": "came",
+     "start": 13.38,
+     "end": 13.64
+    },
+    {
+     "text": "twelve",
+     "start": 13.64,
+     "end": 13.96
+    },
+    {
+     "text": "player",
+     "start": 13.96,
+     "end": 14.3
+    },
+    {
+     "text": "checks,",
+     "start": 14.3,
+     "end": 14.74
+    },
+    {
+     "text": "written",
+     "start": 14.74,
+     "end": 15.4
+    },
+    {
+     "text": "before",
+     "start": 15.4,
+     "end": 15.8
+    },
+    {
+     "text": "either",
+     "start": 15.8,
+     "end": 16.04
+    },
+    {
+     "text": "build",
+     "start": 16.04,
+     "end": 16.36
+    },
+    {
+     "text": "existed.",
+     "start": 16.36,
+     "end": 16.74
+    }
+   ]
+  },
+  "clock": {
+   "audio": "voice/clock.wav",
+   "duration": 17.494,
+   "words": [
+    {
+     "text": "Check",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "text": "one:",
+     "start": 0.2,
+     "end": 0.48
+    },
+    {
+     "text": "jump,",
+     "start": 0.48,
+     "end": 0.86
+    },
+    {
+     "text": "on",
+     "start": 0.86,
+     "end": 1.12
+    },
+    {
+     "text": "three",
+     "start": 1.12,
+     "end": 1.36
+    },
+    {
+     "text": "screens.",
+     "start": 1.36,
+     "end": 2.0
+    },
+    {
+     "text": "On",
+     "start": 2.58,
+     "end": 2.66
+    },
+    {
+     "text": "its",
+     "start": 2.66,
+     "end": 2.78
+    },
+    {
+     "text": "own,",
+     "start": 2.78,
+     "end": 3.14
+    },
+    {
+     "text": "Keero",
+     "start": 3.14,
+     "end": 3.48
+    },
+    {
+     "text": "tied",
+     "start": 3.48,
+     "end": 3.82
+    },
+    {
+     "text": "the",
+     "start": 3.82,
+     "end": 4.02
+    },
+    {
+     "text": "jump",
+     "start": 4.02,
+     "end": 4.24
+    },
+    {
+     "text": "to",
+     "start": 4.24,
+     "end": 4.4
+    },
+    {
+     "text": "the",
+     "start": 4.4,
+     "end": 4.5
+    },
+    {
+     "text": "frame",
+     "start": 4.5,
+     "end": 4.74
+    },
+    {
+     "text": "rate.",
+     "start": 4.74,
+     "end": 5.1
+    },
+    {
+     "text": "Point",
+     "start": 5.1,
+     "end": 5.47
+    },
+    {
+     "text": "eight",
+     "start": 5.47,
+     "end": 5.84
+    },
+    {
+     "text": "six",
+     "start": 5.84,
+     "end": 6.21
+    },
+    {
+     "text": "metres",
+     "start": 6.21,
+     "end": 6.58
+    },
+    {
+     "text": "on",
+     "start": 6.58,
+     "end": 6.86
+    },
+    {
+     "text": "a",
+     "start": 6.86,
+     "end": 7.0
+    },
+    {
+     "text": "thirty",
+     "start": 7.0,
+     "end": 7.32
+    },
+    {
+     "text": "hertz",
+     "start": 7.32,
+     "end": 7.66
+    },
+    {
+     "text": "phone,",
+     "start": 7.66,
+     "end": 7.96
+    },
+    {
+     "text": "point",
+     "start": 7.96,
+     "end": 8.333
+    },
+    {
+     "text": "nine",
+     "start": 8.333,
+     "end": 8.707
+    },
+    {
+     "text": "four",
+     "start": 8.707,
+     "end": 9.08
+    },
+    {
+     "text": "on",
+     "start": 9.08,
+     "end": 9.44
+    },
+    {
+     "text": "a",
+     "start": 9.44,
+     "end": 9.56
+    },
+    {
+     "text": "gaming",
+     "start": 9.56,
+     "end": 9.82
+    },
+    {
+     "text": "laptop.",
+     "start": 9.82,
+     "end": 10.34
+    },
+    {
+     "text": "The",
+     "start": 11.0,
+     "end": 11.08
+    },
+    {
+     "text": "Game",
+     "start": 11.08,
+     "end": 11.34
+    },
+    {
+     "text": "DNA",
+     "start": 11.34,
+     "end": 11.92
+    },
+    {
+     "text": "build",
+     "start": 11.92,
+     "end": 12.24
+    },
+    {
+     "text": "runs",
+     "start": 12.24,
+     "end": 12.68
+    },
+    {
+     "text": "on",
+     "start": 12.68,
+     "end": 12.94
+    },
+    {
+     "text": "a",
+     "start": 12.94,
+     "end": 13.06
+    },
+    {
+     "text": "fixed",
+     "start": 13.06,
+     "end": 13.28
+    },
+    {
+     "text": "sixty",
+     "start": 13.28,
+     "end": 13.7
+    },
+    {
+     "text": "tick",
+     "start": 13.7,
+     "end": 13.98
+    },
+    {
+     "text": "clock.",
+     "start": 13.98,
+     "end": 14.38
+    },
+    {
+     "text": "Point",
+     "start": 14.38,
+     "end": 14.8
+    },
+    {
+     "text": "five",
+     "start": 14.8,
+     "end": 15.22
+    },
+    {
+     "text": "two",
+     "start": 15.22,
+     "end": 15.64
+    },
+    {
+     "text": "metres,",
+     "start": 15.64,
+     "end": 16.06
+    },
+    {
+     "text": "on",
+     "start": 16.06,
+     "end": 16.38
+    },
+    {
+     "text": "every",
+     "start": 16.38,
+     "end": 16.68
+    },
+    {
+     "text": "screen.",
+     "start": 16.68,
+     "end": 17.08
+    }
+   ]
+  },
+  "camera": {
+   "audio": "voice/camera.wav",
+   "duration": 16.394,
+   "words": [
+    {
+     "text": "Check",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "text": "two:",
+     "start": 0.26,
+     "end": 0.54
+    },
+    {
+     "text": "back",
+     "start": 0.54,
+     "end": 0.84
+    },
+    {
+     "text": "up",
+     "start": 0.84,
+     "end": 1.0
+    },
+    {
+     "text": "against",
+     "start": 1.0,
+     "end": 1.22
+    },
+    {
+     "text": "a",
+     "start": 1.22,
+     "end": 1.38
+    },
+    {
+     "text": "house.",
+     "start": 1.38,
+     "end": 1.74
+    },
+    {
+     "text": "Keero's",
+     "start": 1.74,
+     "end": 2.72
+    },
+    {
+     "text": "camera",
+     "start": 2.72,
+     "end": 3.0
+    },
+    {
+     "text": "went",
+     "start": 3.0,
+     "end": 3.24
+    },
+    {
+     "text": "four",
+     "start": 3.24,
+     "end": 3.56
+    },
+    {
+     "text": "and",
+     "start": 3.56,
+     "end": 3.72
+    },
+    {
+     "text": "a",
+     "start": 3.72,
+     "end": 3.88
+    },
+    {
+     "text": "half",
+     "start": 3.88,
+     "end": 4.04
+    },
+    {
+     "text": "metres",
+     "start": 4.04,
+     "end": 4.2
+    },
+    {
+     "text": "through",
+     "start": 4.2,
+     "end": 4.5
+    },
+    {
+     "text": "the",
+     "start": 4.5,
+     "end": 4.66
+    },
+    {
+     "text": "wall.",
+     "start": 4.66,
+     "end": 4.92
+    },
+    {
+     "text": "The",
+     "start": 5.46,
+     "end": 5.6
+    },
+    {
+     "text": "Game",
+     "start": 5.6,
+     "end": 5.92
+    },
+    {
+     "text": "DNA",
+     "start": 5.92,
+     "end": 6.46
+    },
+    {
+     "text": "camera",
+     "start": 6.46,
+     "end": 6.88
+    },
+    {
+     "text": "stops",
+     "start": 6.88,
+     "end": 7.2
+    },
+    {
+     "text": "at",
+     "start": 7.2,
+     "end": 7.44
+    },
+    {
+     "text": "the",
+     "start": 7.44,
+     "end": 7.56
+    },
+    {
+     "text": "surface.",
+     "start": 7.56,
+     "end": 7.94
+    },
+    {
+     "text": "It",
+     "start": 8.48,
+     "end": 8.64
+    },
+    {
+     "text": "still",
+     "start": 8.64,
+     "end": 8.88
+    },
+    {
+     "text": "dips",
+     "start": 8.88,
+     "end": 9.16
+    },
+    {
+     "text": "ten",
+     "start": 9.16,
+     "end": 9.48
+    },
+    {
+     "text": "centimetres",
+     "start": 9.48,
+     "end": 9.94
+    },
+    {
+     "text": "in,",
+     "start": 9.94,
+     "end": 10.34
+    },
+    {
+     "text": "so",
+     "start": 10.34,
+     "end": 10.58
+    },
+    {
+     "text": "our",
+     "start": 10.58,
+     "end": 10.72
+    },
+    {
+     "text": "strict",
+     "start": 10.72,
+     "end": 10.96
+    },
+    {
+     "text": "check",
+     "start": 10.96,
+     "end": 11.3
+    },
+    {
+     "text": "fails",
+     "start": 11.3,
+     "end": 11.66
+    },
+    {
+     "text": "both",
+     "start": 11.66,
+     "end": 11.94
+    },
+    {
+     "text": "builds.",
+     "start": 11.94,
+     "end": 12.46
+    },
+    {
+     "text": "But",
+     "start": 12.92,
+     "end": 13.06
+    },
+    {
+     "text": "that's",
+     "start": 13.06,
+     "end": 13.38
+    },
+    {
+     "text": "ten",
+     "start": 13.38,
+     "end": 13.62
+    },
+    {
+     "text": "centimetres,",
+     "start": 13.62,
+     "end": 14.18
+    },
+    {
+     "text": "against",
+     "start": 14.18,
+     "end": 14.78
+    },
+    {
+     "text": "four",
+     "start": 14.78,
+     "end": 15.22
+    },
+    {
+     "text": "and",
+     "start": 15.22,
+     "end": 15.501
+    },
+    {
+     "text": "a",
+     "start": 15.501,
+     "end": 15.782
+    },
+    {
+     "text": "half",
+     "start": 15.782,
+     "end": 16.063
+    },
+    {
+     "text": "metres.",
+     "start": 16.063,
+     "end": 16.344
+    }
+   ]
+  },
+  "tie": {
+   "audio": "voice/tie.wav",
+   "duration": 11.883,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "other",
+     "start": 0.16,
+     "end": 0.34
+    },
+    {
+     "text": "ten",
+     "start": 0.34,
+     "end": 0.6
+    },
+    {
+     "text": "checks?",
+     "start": 0.6,
+     "end": 0.98
+    },
+    {
+     "text": "Both",
+     "start": 1.48,
+     "end": 1.68
+    },
+    {
+     "text": "builds",
+     "start": 1.68,
+     "end": 2.02
+    },
+    {
+     "text": "passed:",
+     "start": 2.02,
+     "end": 2.38
+    },
+    {
+     "text": "pathfinding,",
+     "start": 2.96,
+     "end": 3.52
+    },
+    {
+     "text": "phone",
+     "start": 3.74,
+     "end": 3.96
+    },
+    {
+     "text": "buttons,",
+     "start": 3.96,
+     "end": 4.38
+    },
+    {
+     "text": "controllers,",
+     "start": 4.78,
+     "end": 4.94
+    },
+    {
+     "text": "memory,",
+     "start": 5.3,
+     "end": 5.48
+    },
+    {
+     "text": "life",
+     "start": 5.74,
+     "end": 5.88
+    },
+    {
+     "text": "size",
+     "start": 5.88,
+     "end": 6.18
+    },
+    {
+     "text": "models.",
+     "start": 6.18,
+     "end": 6.64
+    },
+    {
+     "text": "Keero",
+     "start": 6.64,
+     "end": 7.42
+    },
+    {
+     "text": "on",
+     "start": 7.42,
+     "end": 7.7
+    },
+    {
+     "text": "its",
+     "start": 7.7,
+     "end": 7.84
+    },
+    {
+     "text": "own",
+     "start": 7.84,
+     "end": 8.12
+    },
+    {
+     "text": "is",
+     "start": 8.12,
+     "end": 8.32
+    },
+    {
+     "text": "good.",
+     "start": 8.32,
+     "end": 8.62
+    },
+    {
+     "text": "Game",
+     "start": 9.2,
+     "end": 9.46
+    },
+    {
+     "text": "DNA",
+     "start": 9.46,
+     "end": 10.02
+    },
+    {
+     "text": "adds",
+     "start": 10.02,
+     "end": 10.4
+    },
+    {
+     "text": "what",
+     "start": 10.4,
+     "end": 10.62
+    },
+    {
+     "text": "a",
+     "start": 10.62,
+     "end": 10.74
+    },
+    {
+     "text": "studio",
+     "start": 10.74,
+     "end": 11.0
+    },
+    {
+     "text": "knows.",
+     "start": 11.0,
+     "end": 11.5
+    }
+   ]
+  },
+  "code": {
+   "audio": "voice/code.wav",
+   "duration": 13.221,
+   "words": [
+    {
+     "text": "It",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "text": "also",
+     "start": 0.26,
+     "end": 0.62
+    },
+    {
+     "text": "saves",
+     "start": 0.62,
+     "end": 1.02
+    },
+    {
+     "text": "code.",
+     "start": 1.02,
+     "end": 1.44
+    },
+    {
+     "text": "The",
+     "start": 2.1,
+     "end": 2.2
+    },
+    {
+     "text": "Game",
+     "start": 2.2,
+     "end": 2.5
+    },
+    {
+     "text": "DNA",
+     "start": 2.5,
+     "end": 3.14
+    },
+    {
+     "text": "racer",
+     "start": 3.14,
+     "end": 3.48
+    },
+    {
+     "text": "needed",
+     "start": 3.48,
+     "end": 3.84
+    },
+    {
+     "text": "thirty",
+     "start": 3.84,
+     "end": 4.2
+    },
+    {
+     "text": "eight",
+     "start": 4.2,
+     "end": 4.56
+    },
+    {
+     "text": "percent",
+     "start": 4.56,
+     "end": 4.92
+    },
+    {
+     "text": "less",
+     "start": 4.92,
+     "end": 5.2
+    },
+    {
+     "text": "of",
+     "start": 5.2,
+     "end": 5.32
+    },
+    {
+     "text": "its",
+     "start": 5.32,
+     "end": 5.44
+    },
+    {
+     "text": "own,",
+     "start": 5.44,
+     "end": 5.82
+    },
+    {
+     "text": "because",
+     "start": 6.24,
+     "end": 6.52
+    },
+    {
+     "text": "seventeen",
+     "start": 6.52,
+     "end": 7.34
+    },
+    {
+     "text": "tested",
+     "start": 7.34,
+     "end": 7.9
+    },
+    {
+     "text": "Kit",
+     "start": 7.9,
+     "end": 8.22
+    },
+    {
+     "text": "modules",
+     "start": 8.22,
+     "end": 8.7
+    },
+    {
+     "text": "do",
+     "start": 8.7,
+     "end": 8.96
+    },
+    {
+     "text": "the",
+     "start": 8.96,
+     "end": 9.1
+    },
+    {
+     "text": "heavy",
+     "start": 9.1,
+     "end": 9.32
+    },
+    {
+     "text": "lifting.",
+     "start": 9.32,
+     "end": 9.74
+    },
+    {
+     "text": "And",
+     "start": 10.3,
+     "end": 10.5
+    },
+    {
+     "text": "the",
+     "start": 10.5,
+     "end": 10.62
+    },
+    {
+     "text": "zombie",
+     "start": 10.62,
+     "end": 10.96
+    },
+    {
+     "text": "game",
+     "start": 10.96,
+     "end": 11.34
+    },
+    {
+     "text": "shipped",
+     "start": 11.34,
+     "end": 11.7
+    },
+    {
+     "text": "with",
+     "start": 11.7,
+     "end": 11.96
+    },
+    {
+     "text": "twice",
+     "start": 11.96,
+     "end": 12.24
+    },
+    {
+     "text": "the",
+     "start": 12.24,
+     "end": 12.5
+    },
+    {
+     "text": "tests.",
+     "start": 12.5,
+     "end": 12.88
+    }
+   ]
+  },
+  "kiro": {
+   "audio": "voice/kiro.wav",
+   "duration": 17.691,
+   "words": [
+    {
+     "text": "We",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "built",
+     "start": 0.16,
+     "end": 0.4
+    },
+    {
+     "text": "Game",
+     "start": 0.4,
+     "end": 0.7
+    },
+    {
+     "text": "DNA",
+     "start": 0.7,
+     "end": 1.22
+    },
+    {
+     "text": "with",
+     "start": 1.22,
+     "end": 1.52
+    },
+    {
+     "text": "Keero",
+     "start": 1.52,
+     "end": 1.84
+    },
+    {
+     "text": "itself.",
+     "start": 1.84,
+     "end": 2.3
+    },
+    {
+     "text": "Two",
+     "start": 2.96,
+     "end": 3.06
+    },
+    {
+     "text": "specs",
+     "start": 3.06,
+     "end": 3.36
+    },
+    {
+     "text": "planned",
+     "start": 3.36,
+     "end": 3.82
+    },
+    {
+     "text": "it,",
+     "start": 3.82,
+     "end": 4.06
+    },
+    {
+     "text": "with",
+     "start": 4.06,
+     "end": 4.28
+    },
+    {
+     "text": "forty",
+     "start": 4.28,
+     "end": 4.52
+    },
+    {
+     "text": "six",
+     "start": 4.52,
+     "end": 4.76
+    },
+    {
+     "text": "tasks",
+     "start": 4.76,
+     "end": 5.26
+    },
+    {
+     "text": "checked",
+     "start": 5.26,
+     "end": 5.58
+    },
+    {
+     "text": "off.",
+     "start": 5.58,
+     "end": 5.98
+    },
+    {
+     "text": "Steering",
+     "start": 6.5,
+     "end": 6.82
+    },
+    {
+     "text": "files",
+     "start": 6.82,
+     "end": 7.2
+    },
+    {
+     "text": "hold",
+     "start": 7.2,
+     "end": 7.56
+    },
+    {
+     "text": "the",
+     "start": 7.56,
+     "end": 7.74
+    },
+    {
+     "text": "rules.",
+     "start": 7.74,
+     "end": 8.18
+    },
+    {
+     "text": "Hooks",
+     "start": 8.8,
+     "end": 9.02
+    },
+    {
+     "text": "rerun",
+     "start": 9.02,
+     "end": 9.38
+    },
+    {
+     "text": "the",
+     "start": 9.38,
+     "end": 9.56
+    },
+    {
+     "text": "regression",
+     "start": 9.56,
+     "end": 9.92
+    },
+    {
+     "text": "suite",
+     "start": 9.92,
+     "end": 10.34
+    },
+    {
+     "text": "after",
+     "start": 10.34,
+     "end": 10.68
+    },
+    {
+     "text": "every",
+     "start": 10.68,
+     "end": 11.02
+    },
+    {
+     "text": "task.",
+     "start": 11.02,
+     "end": 11.5
+    },
+    {
+     "text": "Ten",
+     "start": 12.06,
+     "end": 12.22
+    },
+    {
+     "text": "custom",
+     "start": 12.22,
+     "end": 12.66
+    },
+    {
+     "text": "agents",
+     "start": 12.66,
+     "end": 13.06
+    },
+    {
+     "text": "split",
+     "start": 13.06,
+     "end": 13.38
+    },
+    {
+     "text": "the",
+     "start": 13.38,
+     "end": 13.58
+    },
+    {
+     "text": "work.",
+     "start": 13.58,
+     "end": 13.88
+    },
+    {
+     "text": "And",
+     "start": 13.88,
+     "end": 14.5
+    },
+    {
+     "text": "Keero",
+     "start": 14.5,
+     "end": 14.93
+    },
+    {
+     "text": "sub-agents",
+     "start": 14.93,
+     "end": 15.36
+    },
+    {
+     "text": "built",
+     "start": 15.36,
+     "end": 15.7
+    },
+    {
+     "text": "all",
+     "start": 15.7,
+     "end": 16.1
+    },
+    {
+     "text": "four",
+     "start": 16.1,
+     "end": 16.42
+    },
+    {
+     "text": "benchmark",
+     "start": 16.42,
+     "end": 16.8
+    },
+    {
+     "text": "games.",
+     "start": 16.8,
+     "end": 17.34
+    }
+   ]
+  },
+  "try": {
+   "audio": "voice/try.wav",
+   "duration": 12.291,
+   "words": [
+    {
+     "text": "Don't",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "text": "take",
+     "start": 0.3,
+     "end": 0.46
+    },
+    {
+     "text": "our",
+     "start": 0.46,
+     "end": 0.64
+    },
+    {
+     "text": "word",
+     "start": 0.64,
+     "end": 0.84
+    },
+    {
+     "text": "for",
+     "start": 0.84,
+     "end": 1.12
+    },
+    {
+     "text": "it.",
+     "start": 1.12,
+     "end": 1.32
+    },
+    {
+     "text": "The",
+     "start": 1.68,
+     "end": 1.82
+    },
+    {
+     "text": "lab",
+     "start": 1.82,
+     "end": 2.06
+    },
+    {
+     "text": "on",
+     "start": 2.06,
+     "end": 2.22
+    },
+    {
+     "text": "our",
+     "start": 2.22,
+     "end": 2.38
+    },
+    {
+     "text": "website",
+     "start": 2.38,
+     "end": 2.76
+    },
+    {
+     "text": "runs",
+     "start": 2.76,
+     "end": 3.12
+    },
+    {
+     "text": "the",
+     "start": 3.12,
+     "end": 3.4
+    },
+    {
+     "text": "same",
+     "start": 3.4,
+     "end": 3.64
+    },
+    {
+     "text": "checks",
+     "start": 3.64,
+     "end": 3.96
+    },
+    {
+     "text": "on",
+     "start": 3.96,
+     "end": 4.22
+    },
+    {
+     "text": "both",
+     "start": 4.22,
+     "end": 4.46
+    },
+    {
+     "text": "builds,",
+     "start": 4.46,
+     "end": 4.96
+    },
+    {
+     "text": "right",
+     "start": 5.22,
+     "end": 5.48
+    },
+    {
+     "text": "in",
+     "start": 5.48,
+     "end": 5.64
+    },
+    {
+     "text": "your",
+     "start": 5.64,
+     "end": 5.78
+    },
+    {
+     "text": "browser.",
+     "start": 5.78,
+     "end": 6.22
+    },
+    {
+     "text": "Then",
+     "start": 6.84,
+     "end": 7.02
+    },
+    {
+     "text": "play",
+     "start": 7.02,
+     "end": 7.26
+    },
+    {
+     "text": "four",
+     "start": 7.26,
+     "end": 7.66
+    },
+    {
+     "text": "demo",
+     "start": 7.66,
+     "end": 8.06
+    },
+    {
+     "text": "games,",
+     "start": 8.06,
+     "end": 8.5
+    },
+    {
+     "text": "all",
+     "start": 8.5,
+     "end": 8.82
+    },
+    {
+     "text": "built",
+     "start": 8.82,
+     "end": 9.12
+    },
+    {
+     "text": "on",
+     "start": 9.12,
+     "end": 9.36
+    },
+    {
+     "text": "one",
+     "start": 9.36,
+     "end": 9.58
+    },
+    {
+     "text": "Kit.",
+     "start": 9.58,
+     "end": 9.88
+    },
+    {
+     "text": "That's",
+     "start": 10.34,
+     "end": 10.6
+    },
+    {
+     "text": "our",
+     "start": 10.6,
+     "end": 10.74
+    },
+    {
+     "text": "Skeleton",
+     "start": 10.74,
+     "end": 11.08
+    },
+    {
+     "text": "Crew",
+     "start": 11.08,
+     "end": 11.46
+    },
+    {
+     "text": "entry.",
+     "start": 11.46,
+     "end": 11.84
+    }
+   ]
+  },
+  "close": {
+   "audio": "voice/close.wav",
+   "duration": 5.02,
+   "words": [
+    {
+     "text": "Keero",
+     "start": 0.05,
+     "end": 0.34
+    },
+    {
+     "text": "writes",
+     "start": 0.34,
+     "end": 0.64
+    },
+    {
+     "text": "the",
+     "start": 0.64,
+     "end": 0.84
+    },
+    {
+     "text": "code.",
+     "start": 0.84,
+     "end": 1.22
+    },
+    {
+     "text": "Game",
+     "start": 1.84,
+     "end": 2.02
+    },
+    {
+     "text": "DNA",
+     "start": 2.02,
+     "end": 2.56
+    },
+    {
+     "text": "gives",
+     "start": 2.56,
+     "end": 2.82
+    },
+    {
+     "text": "it",
+     "start": 2.82,
+     "end": 3.0
+    },
+    {
+     "text": "the",
+     "start": 3.0,
+     "end": 3.08
+    },
+    {
+     "text": "instincts",
+     "start": 3.08,
+     "end": 3.46
+    },
+    {
+     "text": "of",
+     "start": 3.46,
+     "end": 3.7
+    },
+    {
+     "text": "a",
+     "start": 3.7,
+     "end": 3.84
+    },
+    {
+     "text": "game",
+     "start": 3.84,
+     "end": 4.06
+    },
+    {
+     "text": "studio.",
+     "start": 4.06,
+     "end": 4.46
+    }
+   ]
+  }
+ }
+}

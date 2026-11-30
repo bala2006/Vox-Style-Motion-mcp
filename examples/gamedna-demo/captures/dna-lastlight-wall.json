@@ -1,0 +1,3 @@
+{ "dist": "../builds/dna-lastlight/dist", "out": "dna-lastlight-wall.mp4", "width": 960, "height": 540, "seconds": 3,
+  "setup": "await game.restart(); await game.pauseZombie(true); await game.place(6.9, 13.01, -2.939); await lab.frames(40,60);",
+  "events": [{ "t": 0.8, "js": "lab.keyDown('KeyS');" }, { "t": 2.3, "js": "lab.keyUp('KeyS');" }] }
