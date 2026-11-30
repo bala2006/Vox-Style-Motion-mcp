@@ -1,4 +1,0 @@
-{ "dist": "../builds/dna-walk/dist", "query": "?dev&seed=7", "out": "dna-walk.mp4", "seconds": 14, "width": 1280, "height": 720,
-  "events": [{ "t": 0.6, "do": "down", "key": "KeyW", "mark": "walk" }, { "t": 5.5, "do": "press", "key": "KeyV", "mark": "first" }, { "t": 8.5, "do": "up", "key": "KeyW" }, { "t": 8.6, "do": "press", "key": "KeyV", "mark": "third" },
-             { "t": 9.6, "do": "eval", "js": "window.__game.standAtMarker(0)", "mark": "marker" }, { "t": 11.2, "do": "press", "key": "KeyE", "mark": "collect" }],
-  "stateJs": "JSON.stringify(window.__game && window.__game.state)", "stateEvery": 30 }

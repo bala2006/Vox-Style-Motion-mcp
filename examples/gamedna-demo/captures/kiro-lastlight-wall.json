@@ -1,0 +1,3 @@
+{ "dist": "../builds/kiro-lastlight/dist", "out": "kiro-lastlight-wall.mp4", "width": 960, "height": 540, "seconds": 3,
+  "setup": "await game.restart(); await game.pauseZombie(true); await game.place(-28.99, 11.91, 1.571); await lab.frames(40,60);",
+  "events": [{ "t": 0.8, "js": "lab.keyDown('KeyS');" }, { "t": 2.3, "js": "lab.keyUp('KeyS');" }] }

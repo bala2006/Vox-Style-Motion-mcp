@@ -1,0 +1,2 @@
+{ "dist": "../builds/dna-lastlight/dist", "out": "dna-lastlight-walk.mp4", "width": 960, "height": 540, "seconds": 5, "setup": "await game.restart(); await game.pauseZombie(true); await lab.frames(20,60);",
+  "events": [{ "t": 0.2, "js": "lab.keyDown('KeyW');" }, { "t": 2.2, "js": "lab.keyDown('Space');" }, { "t": 2.4, "js": "lab.keyUp('Space');" }, { "t": 4.6, "js": "lab.keyUp('KeyW');" }] }

@@ -1,0 +1,2 @@
+{ "dist": "../builds/dna-apex/dist", "out": "dna-apex-drive.mp4", "width": 960, "height": 540, "seconds": 5, "setup": "await game.restart(); for (let i = 0; i < 400 && lab.state().phase !== 'racing'; i++) await lab.frames(1, 60);",
+  "events": [{ "t": 0.1, "js": "lab.keyDown('ArrowUp');" }] }

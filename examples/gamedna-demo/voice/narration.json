@@ -1,47 +1,39 @@
 [
  {
   "id": "hook",
-  "text": "Ask an AI for a 3D game, and it will pass its own tests. Then you press play."
+  "text": "This zombie game passed forty five tests. Yet on a gaming laptop, you jump higher than on a phone. Players notice. Tests didn't."
  },
  {
-  "id": "setup",
-  "text": "So we ran an experiment. Same brief, same Keero, same model, one run each. One project starts empty. The other has Game DNA installed."
+  "id": "what",
+  "text": "Keero can write a game. What it lacks is a studio's experience: a steady clock for physics, a camera that dodges walls. Game DNA packs that experience into Keero. Twenty five skills it reads when a decision comes up, twenty four tested building blocks, and a director that plans the work. Keero still writes every line."
  },
  {
-  "id": "race",
-  "text": "Game one is a racer. Both builds pass every test, and both drive themselves around the track. Without Game DNA, you get flat light and a boxy car. With Game DNA, the Kit's lit stage adds sky, sun shadows and fog, around a coupe built to real dimensions."
+  "id": "test",
+  "text": "We tested it on two requests a real person might type: a zombie survival game, and a racer for phones, laptops and controllers. Keero built each one twice, on its own and with Game DNA. Then came twelve player checks, written before either build existed."
  },
  {
-  "id": "cockpit",
-  "text": "Now press C for the cockpit. Without Game DNA, a glowing hood fills a third of the screen. With Game DNA, the camera sits at the driver's eye, behind a dash, pillars and a mirror."
+  "id": "clock",
+  "text": "Check one: jump, on three screens. On its own, Keero tied the jump to the frame rate. Point eight six metres on a thirty hertz phone, point nine four on a gaming laptop. The Game DNA build runs on a fixed sixty tick clock. Point five two metres, on every screen."
  },
  {
-  "id": "walk",
-  "text": "Game two is a walk through a valley, in third person. Without Game DNA, there is no person. With Game DNA, a walker one point seven five meters tall, built from measured body proportions, strolls past a parked car into the village."
+  "id": "camera",
+  "text": "Check two: back up against a house. Keero's camera went four and a half metres through the wall. The Game DNA camera stops at the surface. It still dips ten centimetres in, so our strict check fails both builds. But that's ten centimetres, against four and a half metres."
  },
  {
-  "id": "bug",
-  "text": "So where did he go? On the first frame, the clock reports zero seconds. Speed becomes zero divided by zero. Not a number. The walk animation never recovers, so the walker is never drawn. And all thirty six tests still pass, because the tests use a fixed step."
+  "id": "tie",
+  "text": "The other ten checks? Both builds passed: pathfinding, phone buttons, controllers, memory, life size models. Keero on its own is good. Game DNA adds what a studio knows."
  },
  {
-  "id": "kit",
-  "text": "Game DNA games run on the Kit's fixed-step loop, sixty ticks a second, and never a zero-length step. The hard parts are already written, and covered by two hundred and ten Kit tests."
- },
- {
-  "id": "numbers",
-  "text": "Across both games, the Game DNA builds imported fifteen Kit modules each. And they wrote fewer lines of their own. Thirty one percent fewer for the racer, thirty nine percent fewer for the walking game."
- },
- {
-  "id": "how",
-  "text": "How does it work? A Director skill fingerprints the project and writes Game Contracts. Then each decision opens one focused skill, out of twenty five, which points at tested code instead of prose."
+  "id": "code",
+  "text": "It also saves code. The Game DNA racer needed thirty eight percent less of its own, because seventeen tested Kit modules do the heavy lifting. And the zombie game shipped with twice the tests."
  },
  {
   "id": "kiro",
-  "text": "Game DNA was built with Keero itself. Specs drove every phase. Steering holds the rules. Hooks run the regression suite again after each task. And ten custom agents split the work, with a scope check on every write."
+  "text": "We built Game DNA with Keero itself. Two specs planned it, with forty six tasks checked off. Steering files hold the rules. Hooks rerun the regression suite after every task. Ten custom agents split the work. And Keero sub-agents built all four benchmark games."
  },
  {
-  "id": "skeleton",
-  "text": "That is our Skeleton Crew entry. One skeleton, four games. Two Phaser games, and two three J S games, all built on the same Kit."
+  "id": "try",
+  "text": "Don't take our word for it. The lab on our website runs the same checks on both builds, right in your browser. Then play four demo games, all built on one Kit. That's our Skeleton Crew entry."
  },
  {
   "id": "close",
